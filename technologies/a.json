@@ -127,6 +127,16 @@
     "oss": true,
     "website": "https://abp.io/"
   },
+  "ACTV8": {
+    "cats": [
+      36
+    ],
+    "icon": "ACTV8.svg",
+    "js": {
+      "a8MpParams": ""
+    },
+    "website": "https://www.actv8me.com/"
+  },
   "AD EBiS": {
     "cats": [
       36,
@@ -221,6 +231,17 @@
       "\\.ai-log\\.biz/"
     ],
     "website": "https://www.ai-log.biz/"
+  },
+  "AIDEM Technologies": {
+    "cats": [
+      36
+    ],
+    "icon": "AIDEM Technologies.png",
+    "scripts": [
+      "//zero\\.aidemsrv\\.com/dist/prebid\\.js",
+      "stream\\.aidemsrv\\.com/lib/stream\\.js"
+    ],
+    "website": "https://www.aidem.com/"
   },
   "AIMEOS": {
     "cats": [
@@ -404,6 +425,17 @@
     ],
     "website": "https://apispreadsheets.com"
   },
+  "APPLOVIN": {
+    "cats": [
+      36
+    ],
+    "description": "APPLOVIN is an advertising platform.",
+    "icon": "APPLOVIN.png",
+    "scriptSrc": [
+      "\\.applovin\\.com"
+    ],
+    "website": "https://www.applovin.com/"
+  },
   "ARCaptcha": {
     "cats": [
       16
@@ -434,6 +466,20 @@
       "\\.ari-secure\\.com/"
     ],
     "website": "https://arinet.com"
+  },
+  "ARM JS": {
+    "cats": [
+      59
+    ],
+    "description": "ARM JS is a JavaScript library that centralizes data management and streamlines interactions with APIs.",
+    "icon": "ARMJS.svg",
+    "js": {
+      "ARM.aliases": ""
+    },
+    "pricing": [
+      "freemium"
+    ],
+    "website": "https://github.com/michaeljymsgutierrez/arm-js-library"
   },
   "ASP.NET Boilerplate": {
     "cats": [
@@ -571,6 +617,22 @@
     },
     "website": "https://awstats.sourceforge.net"
   },
+  "Aacio": {
+    "cats": [
+      6
+    ],
+    "description": "Aacio is an all-in-one platform that integrates multiple applications to offer tools, support, and resources aimed at facilitating business operations and growth.",
+    "icon": "Aacio.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "app\\.aacio\\.io"
+    ],
+    "website": "https://aacio.io"
+  },
   "Aarki": {
     "cats": [
       36
@@ -599,6 +661,18 @@
       "assets\\.aasaan\\.app"
     ],
     "website": "https://aasaan.app"
+  },
+  "AbanteCart": {
+    "cats": [
+      6
+    ],
+    "description": "AbanteCart is an open-source ecommerce platform designed to help businesses create and manage online stores with built-in product management, order processing, and customer engagement features.",
+    "icon": "AbanteCart.svg",
+    "meta": {
+      "generator": "^AbanteCart"
+    },
+    "oss": true,
+    "website": "https://www.abantecart.com"
   },
   "AbhiCMS": {
     "cats": [
@@ -633,6 +707,20 @@
     "saas": true,
     "website": "https://abicart.com/"
   },
+  "Abla": {
+    "cats": [
+      10
+    ],
+    "description": "Abla is a French privacy-friendly, cookieless web analytics service.",
+    "icon": "Abla.png",
+    "scriptSrc": [
+      "s\\.abla\\.io/abla\\.js"
+    ],
+    "website": "https://abla.io",
+    "xhr": [
+      "\\.abla\\.io"
+    ]
+  },
   "Able CDP": {
     "cats": [
       97
@@ -649,6 +737,23 @@
       "app\\.ablecdp\\.com"
     ],
     "website": "https://www.ablecdp.com"
+  },
+  "AboutMyClinic": {
+    "cats": [
+      1
+    ],
+    "description": "AboutMyClinic is a website builder designed exclusively for doctors to create and manage professional medical practice websites.",
+    "icon": "AboutMyClinic.svg",
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "www\\.aboutmyclinic\\.com"
+    ],
+    "website": "https://www.aboutmyclinic.com"
   },
   "Abralytics": {
     "cats": [
@@ -706,6 +811,21 @@
       "\\.accentuate\\.io/"
     ],
     "website": "https://www.accentuate.io"
+  },
+  "Acceptd": {
+    "cats": [
+      72
+    ],
+    "description": "Acceptd is a premier application and audition management platform designed to streamline the submission, review, and selection process for organizations and educational institutions.",
+    "icon": "Acceptd.svg",
+    "meta": {
+      "application-name": "^Acceptd Application$"
+    },
+    "saas": true,
+    "scripts": [
+      "\\.getacceptd\\.com"
+    ],
+    "website": "https://getacceptd.com"
   },
   "Accertify": {
     "cats": [
@@ -770,6 +890,24 @@
       "acsbapp?\\.com/.*/acsb\\.js"
     ],
     "website": "https://accessibe.com"
+  },
+  "AccessiWay": {
+    "cats": [
+      68
+    ],
+    "description": "AccessiWay is a solution focused on digital accessibility and compliance for organizations seeking to meet established standards.",
+    "icon": "AccessiWay.svg",
+    "js": {
+      "accessWidget.config.footerHtml": ""
+    },
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "www\\.accessiway\\.at"
+    ],
+    "website": "https://www.accessiway.com"
   },
   "Accessibility Toolbar Plugin": {
     "cats": [
@@ -905,6 +1043,25 @@
     },
     "oss": true,
     "website": "https://github.com/ajaxorg/ace"
+  },
+  "AceShop": {
+    "cats": [
+      6
+    ],
+    "description": "AceShop is a full-featured ecommerce component for Joomla that enables online store creation and management within the Joomla content management system.",
+    "icon": "AceShop.svg",
+    "oss": true,
+    "pricing": [
+      "freemium"
+    ],
+    "requires": [
+      "Joomla",
+      "jQuery"
+    ],
+    "scriptSrc": [
+      "/aceshopjquery/aceshopjquery/"
+    ],
+    "website": "https://www.joomace.net/joomla-extensions/aceshop-joomla-shopping-cart"
   },
   "Acecounter": {
     "cats": [
@@ -1264,6 +1421,21 @@
     ],
     "website": "https://activ8commerce.com"
   },
+  "ActivEngage": {
+    "cats": [
+      52
+    ],
+    "description": "ActivEngage is an automotive chat service that enables real-time website messaging between dealerships and customers.",
+    "icon": "ActivEngage.svg",
+    "js": {
+      "ActivEngage": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "pageview\\.activengage\\.com"
+    ],
+    "website": "https://www.activengage.com"
+  },
   "ActiveCampaign": {
     "cats": [
       32,
@@ -1348,6 +1520,20 @@
     ],
     "website": "https://www.adlightning.com"
   },
+  "Ad-Shield": {
+    "cats": [
+      36
+    ],
+    "description": "Ad-Shield is an adblock-recovery layer; publisher pages load its loader from html-load.com and talk to content-loader.com.",
+    "icon": "Ad-Shield.png",
+    "scriptSrc": [
+      "[/.](?:html-load|content-loader)\\.com/"
+    ],
+    "website": "https://www.ad-shield.io",
+    "xhr": [
+      "(?:^|\\.)(?:html-load|content-loader|error-report)\\.com$"
+    ]
+  },
   "AdBridg": {
     "cats": [
       36
@@ -1413,6 +1599,25 @@
       "\\.adglare\\.net/"
     ],
     "website": "https://www.adglare.com"
+  },
+  "AdGrid": {
+    "cats": [
+      36
+    ],
+    "description": "AdGrid is a header-bidding and ad management platform that helps publishers monetize their inventory.",
+    "icon": "AdGrid.png",
+    "js": {
+      "adgridConfig": "",
+      "adgridFqdn": "",
+      "adgridDomainId": ""
+    },
+    "scriptSrc": [
+      "console\\.adgrid\\.io/"
+    ],
+    "website": "https://www.adgrid.io",
+    "xhr": [
+      "\\.adgrid\\.io"
+    ]
   },
   "AdInfinity": {
     "cats": [
@@ -1725,6 +1930,29 @@
     ],
     "website": "https://adalyser.com/"
   },
+  "Adaptix": {
+    "cats": [
+      76,
+      32
+    ],
+    "description": "Adaptix is a marketing automation platform that uses AI to help businesses create personalized customer experiences.",
+    "icon": "Adaptix.svg",
+    "js": {
+      "AdaptixFormValidations": "",
+      "AdaptixLang": "",
+      "AdaptixSDK": "",
+      "AdaptixSDKLoaded": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "\\.adaptix\\.ai/"
+    ],
+    "website": "https://www.adaptix.ai"
+  },
   "Adara": {
     "cats": [
       36
@@ -1857,6 +2085,16 @@
     ],
     "website": "https://co.addi.com/"
   },
+  "Addingwell SST": {
+    "cats": [
+      42
+    ],
+    "html": [
+      "\\.js\\?aw='.*?\\+.*?dl;"
+    ],
+    "icon": "Addingwell SST.png",
+    "website": "https://www.addingwell.com"
+  },
   "Addsearch": {
     "cats": [
       29
@@ -1876,6 +2114,22 @@
       "//addsearch\\.com/js/"
     ],
     "website": "https://www.addsearch.com/"
+  },
+  "Adenzo": {
+    "cats": [
+      32
+    ],
+    "description": "Adenzo is a B2B sales and marketing platform for managing customer relationships, automating outreach, and analyzing performance to support lead generation and sales operations.",
+    "icon": "Adenzo.svg",
+    "js": {
+      "AdenzoTrack": "",
+      "adenzo_contact_id": ""
+    },
+    "saas": true,
+    "scripts": [
+      "live\\.adenzo\\.com"
+    ],
+    "website": "https://www.adenzo.com"
   },
   "Adevole": {
     "cats": [
@@ -2016,6 +2270,20 @@
       "\\.adlooxtracking\\.com/"
     ],
     "website": "https://www.adloox.com"
+  },
+  "Admatic": {
+    "cats": [
+      36
+    ],
+    "description": "Admatic is a Turkish advertising and supply-side platform (SSP) that serves ads via header bidding and programmatic exchanges.",
+    "icon": "Admatic.png",
+    "scriptSrc": [
+      "\\.admatic\\.com\\.tr/"
+    ],
+    "website": "https://www.admatic.com.tr",
+    "xhr": [
+      "\\.admatic\\.(?:com\\.tr|de|io)"
+    ]
   },
   "AdminBuy": {
     "cats": [
@@ -2163,6 +2431,45 @@
     ],
     "website": "https://adnegah.net"
   },
+  "Adnuntius": {
+    "cats": [
+      36
+    ],
+    "icon": "Adnuntius.png",
+    "scripts": [
+      "cdn\\.adnuntius\\.com/adn\\.js"
+    ],
+    "website": "https://adnuntius.com"
+  },
+  "Adnymics": {
+    "cats": [
+      76
+    ],
+    "description": "Adnymics is a platform that enables personalization in ecommerce by tailoring content, recommendations, and experiences to individual users based on their behavior and preferences.",
+    "icon": "Adnymics.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "trac\\.adnymics\\.com"
+    ],
+    "website": "https://adnymics.com"
+  },
+  "Adobe": {
+    "cats": [
+      19
+    ],
+    "description": "Adobe enterprise domain claim, used by the Adobe Admin Console to verify ownership of a domain for Adobe identity management.",
+    "dns": {
+      "TXT": [
+        "adobe-idp-site-verification="
+      ]
+    },
+    "icon": "Adobe.svg",
+    "saas": true,
+    "website": "https://www.adobe.com"
+  },
   "Adobe Analytics": {
     "cats": [
       10
@@ -2271,6 +2578,16 @@
     "saas": true,
     "website": "https://business.adobe.com/uk/products/experience-manager/scene7-login.html"
   },
+  "Adobe Edge Web Fonts": {
+    "cats": [
+      17
+    ],
+    "icon": "Adobe Edge Web Fonts.png",
+    "scriptSrc": [
+      "use\\.edgefonts\\.net"
+    ],
+    "website": "https://edgewebfonts.adobe.com"
+  },
   "Adobe Experience Manager": {
     "cats": [
       1
@@ -2302,6 +2619,19 @@
       "aem-(?:GridColumn|apps/)|AEMMode"
     ],
     "website": "https://www.adobe.com/marketing/experience-manager.html"
+  },
+  "Adobe Experience Manager Edge Delivery Services": {
+    "cats": [
+      1
+    ],
+    "cpe": "cpe:2.3:a:adobe:experience_manager:*:*:*:*:*:*:*:*",
+    "description": "Edge Delivery Services in Adobe Experience Manager Sites as a Cloud Service, also know as Helix, Franklin, Next-Generation Composability is a fast and lightweight content management system from Adobe.",
+    "icon": "Adobe Experience Platform.svg",
+    "scriptSrc": [
+      "^.+/scripts/aem\\.js$",
+      "^.+/scripts/lib-franklin\\.js$"
+    ],
+    "website": "https://www.aem.live"
   },
   "Adobe Experience Manager Franklin": {
     "cats": [
@@ -2596,6 +2926,25 @@
     ],
     "website": "https://www.advancedcustomfields.com"
   },
+  "Adventive": {
+    "cats": [
+      36
+    ],
+    "description": "Adventive is an ad-serving and rich-media advertising platform; its ad tags are served from ads.adventive.com.",
+    "dom": [
+      "script[src*=\"ads.adventive.com/\"]",
+      "img[src*=\"ads.adventive.com/\"]",
+      "iframe[src*=\"ads.adventive.com/\"]"
+    ],
+    "icon": "Adventive.png",
+    "scriptSrc": [
+      "ads\\.adventive\\.com/"
+    ],
+    "website": "https://adventive.com",
+    "xhr": [
+      "ads\\.adventive\\.com"
+    ]
+  },
   "Advert Stream": {
     "cats": [
       36
@@ -2646,6 +2995,45 @@
       "\\.advin\\.cz/"
     ],
     "website": "https://www.advin.cz"
+  },
+  "Advisible": {
+    "cats": [
+      36
+    ],
+    "icon": "Advisible.png",
+    "scripts": [
+      "//cdn\\.advisible\\.com"
+    ],
+    "website": "https://www.advisible.com"
+  },
+  "Adwos CMS": {
+    "cats": [
+      1,
+      6
+    ],
+    "description": "Adwos CMS is a turnkey CMS for classified ads, marketplaces and rental services. Go 1.24 backend + Next.js 16 frontend, PostgreSQL 16, Redis. Self-hosted, one-time license per domain.",
+    "icon": "Adwos CMS.svg",
+    "website": "https://adwos.org",
+    "saas": false,
+    "oss": false,
+    "pricing": [
+      "onetime",
+      "low"
+    ],
+    "meta": {
+      "generator": "^Adwos CMS",
+      "application-name": "^Adwos CMS$"
+    },
+    "html": [
+      "<meta[^>]+property=\"og:site_name\"[^>]+content=\"Adwos CMS\"",
+      "<meta[^>]+name=\"adwos:powered-by\""
+    ],
+    "implies": [
+      "Next.js",
+      "Go",
+      "PostgreSQL",
+      "Redis"
+    ]
   },
   "Adyen": {
     "cats": [
@@ -2964,6 +3352,23 @@
     ],
     "website": "https://wordpress.org/plugins/age-gate"
   },
+  "Agendize": {
+    "cats": [
+      72
+    ],
+    "description": "Agendize is a next-generation, all-in-one platform that streamlines scheduling, secures data, and improves the performance and efficiency of appointment management.",
+    "icon": "Agendize.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.agendize\\.com/"
+    ],
+    "website": "https://www.agendize.com"
+  },
   "AgentFire": {
     "cats": [
       32
@@ -3019,6 +3424,21 @@
     ],
     "website": "https://agilitycms.com"
   },
+  "Agillic": {
+    "cats": [
+      32
+    ],
+    "description": "Agillic is a Nordic marketing automation platform that delivers scalable, personalized campaigns while ensuring operational efficiency and full GDPR compliance.",
+    "icon": "Agillic.svg",
+    "saas": true,
+    "scriptSrc": [
+      "\\.agilliccdn\\.com"
+    ],
+    "scripts": [
+      "\\.agillic\\.eu"
+    ],
+    "website": "https://agillic.com"
+  },
   "Agoda": {
     "cats": [
       104
@@ -3037,6 +3457,35 @@
     ],
     "saas": true,
     "website": "https://www.agoda.com"
+  },
+  "Agora": {
+    "cats": [
+      62
+    ],
+    "description": "Agora is a real-time engagement platform that provides infrastructure for interactive communication across applications.",
+    "headers": {
+      "Content-Security-Policy": "\\.agora\\.io"
+    },
+    "icon": "Agora.svg",
+    "pricing": [
+      "mid",
+      "recurring",
+      "payg",
+      "poa"
+    ],
+    "website": "https://www.agora.io"
+  },
+  "Agorize": {
+    "cats": [
+      101
+    ],
+    "description": "Agorize is a platform that enables businesses to identify and connect with talent through innovation challenges and collaborative programs.",
+    "icon": "Agorize.svg",
+    "saas": true,
+    "scriptSrc": [
+      "\\.fs\\.agorize\\.com"
+    ],
+    "website": "https://www.agorize.com"
   },
   "Ahoy": {
     "cats": [
@@ -3198,6 +3647,25 @@
       "cdn\\.aimtell\\.\\w+/"
     ],
     "website": "https://aimtell.com"
+  },
+  "Aimy": {
+    "cats": [
+      72
+    ],
+    "description": "Aimy is a salon management platform that provides scheduling tools, a virtual assistant, and calendar maintenance features to streamline salon operations.",
+    "icon": "Aimy.svg",
+    "js": {
+      "MeetAimyMeta": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "widget\\.meetaimy\\.com"
+    ],
+    "website": "https://meetaimy.com"
   },
   "Air360": {
     "cats": [
@@ -3418,6 +3886,18 @@
     "saas": true,
     "website": "https://www.aivo.co"
   },
+  "Ajax.NET Professional": {
+    "cats": [
+      12
+    ],
+    "description": "Ajax.NET Professional is a legacy framework that generates JavaScript proxies to call .NET server-side methods via AJAX.",
+    "js": {
+      "AjaxPro": "",
+      "AjaxPro.version": "^([\\d\\.]+)$\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://github.com/michaelschwarz/Ajax.NET-Professional"
+  },
   "Akamai": {
     "cats": [
       31
@@ -3454,6 +3934,22 @@
     ],
     "saas": true,
     "website": "https://www.akamai.com/us/en/products/security/bot-manager.jsp"
+  },
+  "Akamai Connected Cloud": {
+    "cats": [
+      62
+    ],
+    "description": "Akamai Connected Cloud is a distributed cloud platform that combines core compute, edge services, and security to run applications at global scale.",
+    "icon": "Akamai.svg",
+    "implies": [
+      "Akamai"
+    ],
+    "pricing": [
+      "payg",
+      "recurring"
+    ],
+    "saas": false,
+    "website": "https://www.akamai.com/solutions/cloud-computing"
   },
   "Akamai Web Application Protector": {
     "cats": [
@@ -3548,6 +4044,21 @@
       "\\.akerolabs\\.com"
     ],
     "website": "https://akerolabs.com"
+  },
+  "Akia": {
+    "cats": [
+      52
+    ],
+    "description": "Akia is a platform offering AI-powered communication tools designed to streamline messaging and guest interactions within the hospitality industry.",
+    "icon": "Akia.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "web\\.akia\\.ai"
+    ],
+    "website": "https://www.akia.com"
   },
   "Akilli Ticaret": {
     "cats": [
@@ -3893,6 +4404,21 @@
     "saas": true,
     "website": "https://apps.shopify.com/ali-reviews"
   },
+  "Alia": {
+    "cats": [
+      100,
+      110
+    ],
+    "description": "Alia is a Shopify app to design Email and SMS sign-up pop-up units",
+    "icon": "Alia.png",
+    "implies": [
+      "Shopify"
+    ],
+    "js": {
+      "alia": ""
+    },
+    "website": "https://www.alialearn.com/"
+  },
   "Alibaba Cloud CDN": {
     "cats": [
       31
@@ -3935,6 +4461,36 @@
     ],
     "website": "https://help.aliyun.com/document_detail/193141.html"
   },
+  "Alimama": {
+    "cats": [
+      32
+    ],
+    "description": "Alimama is a data-driven marketing technology platform that enables businesses to optimize campaigns and audience engagement through advanced analytics.",
+    "icon": "Alimama.svg",
+    "saas": true,
+    "scriptSrc": [
+      "\\.alimama\\.com"
+    ],
+    "scripts": [
+      "\\.alimama\\.com"
+    ],
+    "website": "https://www.alimama.com"
+  },
+  "Alinea": {
+    "cats": [
+      1
+    ],
+    "description": "Alinea is a Git-based content management system designed specifically for integration with Next.js projects.",
+    "icon": "Alinea.svg",
+    "meta": {
+      "generator": "^ALinea ([\\d.]+)\\;version:\\1"
+    },
+    "oss": true,
+    "pricing": [
+      "freemium"
+    ],
+    "website": "https://alinea.sh"
+  },
   "Alive5": {
     "cats": [
       52
@@ -3974,6 +4530,30 @@
       "\\.skynettechnologies\\.com/accessibility/"
     ],
     "website": "https://www.skynettechnologies.com/all-in-one-accessibility"
+  },
+  "All in One SEO": {
+    "cats": [
+      54,
+      87
+    ],
+    "cpe": "cpe:2.3:a:aioseo:all_in_one_seo:*:*:*:*:*:wordpress:*:*",
+    "description": "All in One SEO optimizes a WordPress website and its content for search engines.",
+    "dom": {
+      "script.aioseo-schema": {}
+    },
+    "html": [
+      "<!-- all in one seo ([\\d.]+) \\;version:\\1",
+      "<!-- all in one seo pack ([\\d.]+) \\;version:\\1",
+      "<!-- all in one seo pro ([\\d.]+) \\;version:pro \\1"
+    ],
+    "icon": "AIOSEO.svg",
+    "implies": [
+      "WordPress"
+    ],
+    "meta": {
+      "generator": "^all in one seo \\(aioseo\\) ([\\d\\.]+)\\;version:\\1"
+    },
+    "website": "https://aioseo.com"
   },
   "All in One SEO Pack": {
     "cats": [
@@ -4019,6 +4599,21 @@
     ],
     "saas": true,
     "website": "https://allclients.com"
+  },
+  "AllMyLinks": {
+    "cats": [
+      51
+    ],
+    "description": "AllMyLinks is a personal bio link page that consolidates multiple social media profiles, websites, and contact links into a single shareable online hub.",
+    "icon": "AllMyLinks.svg",
+    "meta": {
+      "application-name": "^AllMyLinks$"
+    },
+    "saas": true,
+    "scripts": [
+      "allmylinks\\.com/"
+    ],
+    "website": "https://allmylinks.com"
   },
   "Allbookable": {
     "cats": [
@@ -4180,6 +4775,23 @@
     ],
     "website": "https://en.alohome.io"
   },
+  "Alpha Review": {
+    "cats": [
+      90
+    ],
+    "description": "Alpha Review is an in-store ecommerce review tool developed in Korea, designed to gather and display customer feedback directly within retail environments.",
+    "icon": "AlphaReview.svg",
+    "js": {
+      "ALPHAREVIEW_FRONT_ALL": "",
+      "alpha_review_count_update": "",
+      "alpha_review_count_update_on": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "/alpha_au\\.js"
+    ],
+    "website": "https://alph.kr"
+  },
   "Alpharank": {
     "cats": [
       10
@@ -4261,6 +4873,17 @@
     ],
     "website": "https://alternc.com"
   },
+  "Altervista Platform": {
+    "cats": [
+      11,
+      88
+    ],
+    "html": [
+      "<a href=\"http://www.altervista.org\">Altervista</a>"
+    ],
+    "icon": "Altervista Platform.png",
+    "website": "https://altervista.com"
+  },
   "Altis": {
     "cats": [
       1
@@ -4335,6 +4958,21 @@
       "poa"
     ],
     "website": "https://alvandcms.com"
+  },
+  "Amap": {
+    "cats": [
+      35
+    ],
+    "description": "Amap is a digital cartography platform providing detailed geographic data, navigation, and location-based services across Asian regions.",
+    "icon": "Amap.svg",
+    "js": {
+      "AMap.ArrayBounds": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "webapi\\.amap\\.com"
+    ],
+    "website": "https://amap.com"
   },
   "Amasty": {
     "cats": [
@@ -4594,6 +5232,22 @@
       "payments\\.amazon\\.com"
     ]
   },
+  "Amazon Route 53": {
+    "cats": [
+      88
+    ],
+    "description": "Amazon Route 53 is AWS's authoritative DNS service; domains using it are served by awsdns nameservers.",
+    "dns": {
+      "NS": [
+        "\\.awsdns-\\d+\\."
+      ],
+      "SOA": [
+        "\\.awsdns-\\d+\\."
+      ]
+    },
+    "icon": "Amazon Web Services.svg",
+    "website": "https://aws.amazon.com/route53/"
+  },
   "Amazon S3": {
     "cats": [
       31
@@ -4744,6 +5398,27 @@
     ],
     "website": "https://www.americanexpress.com/us/express-checkout/"
   },
+  "Amilia": {
+    "cats": [
+      53
+    ],
+    "description": "Amilia is a membership management software.",
+    "icon": "Amilia.svg",
+    "js": {
+      "AMILIA": "",
+      "AMILIA_APP": ""
+    },
+    "meta": {
+      "author": "^Amilia$"
+    },
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://www.amilia.com"
+  },
   "Amiro.CMS": {
     "cats": [
       1
@@ -4851,6 +5526,22 @@
       "\\.amplitude\\.com"
     ]
   },
+  "Ampry": {
+    "cats": [
+      32
+    ],
+    "description": "Ampry is a client acquisition marketing service designed to support law firms in expanding their reach and acquiring new clients.",
+    "icon": "Ampry.svg",
+    "js": {
+      "ampry_acc_code": "",
+      "ampry_script": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "\\.ampry\\.com"
+    ],
+    "website": "https://www.ampry.com"
+  },
   "Analysys Ark": {
     "cats": [
       10
@@ -4912,6 +5603,23 @@
     ],
     "website": "https://analyticsconnect.io"
   },
+  "Analyzati": {
+    "cats": [
+      10
+    ],
+    "description": "Analyzati is a privacy-focused analytics tool that measures website performance while protecting user data.",
+    "icon": "Analyzati.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.analyzati\\.com"
+    ],
+    "website": "https://analyzati.com"
+  },
   "Analyzee": {
     "cats": [
       10
@@ -4931,6 +5639,23 @@
       "cdn\\.analyzee\\.io/sdk/(.*)\\.js"
     ],
     "website": "https://analyzee.io"
+  },
+  "Analyzz": {
+    "cats": [
+      10
+    ],
+    "description": "Analyzz is a privacy-focused analytics platform that collects and reports website data while minimizing tracking of individual users.",
+    "icon": "Analyzz.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.analyzz\\.com"
+    ],
+    "website": "https://analyzz.com"
   },
   "AndersNoren Baskerville": {
     "cats": [
@@ -5027,6 +5752,18 @@
     ],
     "website": "https://www.anetwork.ir"
   },
+  "Anexis": {
+    "cats": [
+      53
+    ],
+    "description": "Anexis is a software provider offering tools that streamline communication, sales, and management processes for lodging businesses.",
+    "icon": "Anexis.svg",
+    "saas": true,
+    "scriptSrc": [
+      "\\.cloud\\.anex\\.is"
+    ],
+    "website": "https://anex.is"
+  },
   "Angie": {
     "cats": [
       22
@@ -5042,6 +5779,21 @@
     ],
     "oss": true,
     "website": "https://angie.software/en/"
+  },
+  "Angler AI": {
+    "cats": [
+      32
+    ],
+    "description": "Angler AI is a platform that helps direct-to-consumer brands improve prospecting strategies and increase customer lifetime value through data-driven insights.",
+    "icon": "Angler.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "static\\.getangler\\.ai"
+    ],
+    "website": "https://www.getangler.ai"
   },
   "Angular": {
     "cats": [
@@ -5105,6 +5857,22 @@
       "/([\\d.rc-]+)?/angular-material(?:\\.min)?\\.js\\;version:\\1"
     ],
     "website": "https://material.angularjs.org"
+  },
+  "Angular Notitia": {
+    "cats": [
+      59,
+      66
+    ],
+    "description": "Easy, flexible toast notification library for Angular applications.",
+    "icon": "AngularNotitia.svg",
+    "oss": true,
+    "website": "https://ngx-notitia.vercel.app",
+    "js": {
+      "ngxNotitia": "(.+)\\;version:\\1"
+    },
+    "implies": [
+      "Angular"
+    ]
   },
   "AngularDart": {
     "cats": [
@@ -5217,6 +5985,27 @@
     "oss": true,
     "website": "https://animate.style"
   },
+  "Animation Addons": {
+    "cats": [
+      87
+    ],
+    "description": "Animation Addons is a WordPress plugin that extends the Elementor page builder with advanced animation effects and widgets for creating visually dynamic content.",
+    "icon": "Animation Addons.svg",
+    "pricing": [
+      "onetime"
+    ],
+    "requires": [
+      "WordPress",
+      "Elementor"
+    ],
+    "scriptSrc": [
+      "/wp-content/plugins/extension-for-animation-addons/"
+    ],
+    "scripts": [
+      "/animation-addons\\.com"
+    ],
+    "website": "https://animation-addons.com"
+  },
   "Aniview Ad Server": {
     "cats": [
       36
@@ -5259,6 +6048,22 @@
       "player\\.aniview\\.com/script/([\\d\\.]+)/\\;version:\\1"
     ],
     "website": "https://aniview.com/video-ad-player/"
+  },
+  "Annoto": {
+    "cats": [
+      15
+    ],
+    "description": "Annoto is a platform that transforms video viewing into an interactive, social, and collaborative experience rather than a passive individual activity.",
+    "icon": "Annoto.svg",
+    "js": {
+      "Annoto.boot": "",
+      "AnnotoApiPromise": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "\\.annoto\\.io"
+    ],
+    "website": "https://www.annoto.net"
   },
   "AnnounceKit": {
     "cats": [
@@ -5380,6 +6185,25 @@
     "saas": true,
     "website": "https://g6.antv.vision"
   },
+  "Antavo": {
+    "cats": [
+      84
+    ],
+    "description": "Antavo is a software platform that provides AI-driven loyalty and promotion management solutions to help businesses design, automate, and analyze customer reward programs.",
+    "icon": "Antavo.svg",
+    "js": {
+      "Antavo.AJAX": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "\\.antavo\\.com"
+    ],
+    "website": "https://antavo.com"
+  },
   "Antee IPO": {
     "cats": [
       1
@@ -5415,6 +6239,24 @@
     ],
     "website": "https://www.anthology.com/products/lifecycle-engagement/alumni-and-advancement/anthology-encompass"
   },
+  "Anthropic": {
+    "cats": [
+      112
+    ],
+    "description": "Anthropic is an AI safety company that develops Claude, a family of large language models, and provides an API for building AI-powered applications. The anthropic-domain-verification TXT record confirms domain ownership for Anthropic services.",
+    "dns": {
+      "TXT": [
+        "anthropic-domain-verification"
+      ]
+    },
+    "icon": "Anthropic.svg",
+    "pricing": [
+      "payg",
+      "freemium"
+    ],
+    "saas": true,
+    "website": "https://www.anthropic.com"
+  },
   "AntiBot.Cloud": {
     "cats": [
       16
@@ -5448,6 +6290,19 @@
     ],
     "website": "https://www.antsomi.com"
   },
+  "Anubis": {
+    "cats": [
+      16
+    ],
+    "cookies": {
+      "techaro.lol-anubis-auth": "",
+      "techaro.lol-anubis-cookie-verification": ""
+    },
+    "description": "Anubis is a system that evaluates the characteristics of incoming HTTP requests to determine their legitimacy and enhance website protection.",
+    "icon": "Anubis.svg",
+    "oss": true,
+    "website": "https://anubis.techaro.lol"
+  },
   "Anura": {
     "cats": [
       36
@@ -5466,6 +6321,27 @@
       "script\\.anura\\.io/"
     ],
     "website": "https://www.anura.io"
+  },
+  "AnyChat": {
+    "cats": [
+      52
+    ],
+    "description": "AnyChat is a real-time conversation system designed to enable communication and message exchange between users.",
+    "icon": "AnyChat.svg",
+    "js": {
+      "anychat.CHATBOX_FRAME": "",
+      "anychatWidget": ""
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "api\\.anychat\\.one"
+    ],
+    "website": "https://anychat.one"
   },
   "AnyClip": {
     "cats": [
@@ -5595,6 +6471,19 @@
     "oss": true,
     "website": "https://wicket.apache.org"
   },
+  "Apanio": {
+    "cats": [
+      6
+    ],
+    "description": "Apanio is a website platform that provides integrated ecommerce features, including a shopping cart, shipping tools, and payment processing, enabling users to create and manage online stores.",
+    "icon": "Apanio.svg",
+    "meta": {
+      "author": "^Apanio$"
+    },
+    "pricing": [],
+    "saas": true,
+    "website": "https://apanio.com"
+  },
   "Apereo CAS": {
     "cats": [
       69
@@ -5672,6 +6561,25 @@
     ],
     "saas": true,
     "website": "https://www.aphixsoftware.com"
+  },
+  "Apiary": {
+    "cats": [
+      47
+    ],
+    "description": "Apiary is an API design stack that provides tools for designing, testing, and documenting APIs, built specifically to support developers throughout the API development process.",
+    "icon": "Apiary.svg",
+    "js": {
+      "Apiary": "",
+      "apiaryUserModel": ""
+    },
+    "meta": {
+      "author": "^Apiary$"
+    },
+    "pricing": [
+      "freemium"
+    ],
+    "saas": true,
+    "website": "https://apiary.io"
   },
   "Apigee": {
     "cats": [
@@ -6202,6 +7110,28 @@
     ],
     "website": "https://www.appsflyer.com/"
   },
+  "Appstle": {
+    "cats": [
+      84
+    ],
+    "description": "Appstle is a platform that boosts ecommerce revenue through retention-focused customer experiences.",
+    "icon": "Appstle.svg",
+    "js": {
+      "AppstleIncluded": "",
+      "appstleInit": ""
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "requires": [
+      "Shopify"
+    ],
+    "saas": true,
+    "website": "https://appstle.com"
+  },
   "Apptus": {
     "cats": [
       76
@@ -6226,6 +7156,18 @@
     ],
     "website": "https://www.apptus.com"
   },
+  "AppuOnline": {
+    "cats": [
+      5
+    ],
+    "description": "AppuOnline is a tool that provides embeddable stock charts for integration into websites or applications.",
+    "dom": [
+      "iframe[src*='www.appuonline.com']"
+    ],
+    "icon": "AppuOnline.svg",
+    "saas": true,
+    "website": "https://www.appuonline.com"
+  },
   "Appwrite": {
     "cats": [
       47
@@ -6244,6 +7186,18 @@
     "xhr": [
       "cloud\\.appwrite\\.io"
     ]
+  },
+  "Appy Pie Builder": {
+    "cats": [
+      51
+    ],
+    "description": "Appypie is a platform that enables the creation of apps and websites using AI.",
+    "icon": "Appypie.svg",
+    "saas": true,
+    "scripts": [
+      "snappy\\.appypie\\.com"
+    ],
+    "website": "https://www.appypie.com"
   },
   "Appzi": {
     "cats": [
@@ -6284,6 +7238,34 @@
     ],
     "saas": true,
     "website": "https://www.aprimo.com"
+  },
+  "Apruvd": {
+    "cats": [
+      16
+    ],
+    "description": "Apruvd is a fraud protection system designed to detect and prevent unauthorized or suspicious transactions.",
+    "icon": "Apruvd.svg",
+    "saas": true,
+    "scriptSrc": [
+      "\\.apruvd\\.com"
+    ],
+    "website": "https://apruvd.com"
+  },
+  "Aptania": {
+    "cats": [
+      97
+    ],
+    "description": "Aptania is an all-in-one customer data platform that provides web analytics, lead generation, and customer insights in a single system.",
+    "icon": "Aptania.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "analytics\\.aptania\\.com/"
+    ],
+    "website": "https://www.aptania.com"
   },
   "AptusShop": {
     "cats": [
@@ -6539,6 +7521,25 @@
     "saas": true,
     "website": "https://argentotheme.com"
   },
+  "Arketa": {
+    "cats": [
+      53
+    ],
+    "description": "Arketa is a business platform for the fitness and wellness industry, providing tools to manage operations and support business growth.",
+    "icon": "Arketa.svg",
+    "js": {
+      "ArketaChatbot": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.arketa\\.co"
+    ],
+    "website": "https://www.arketa.com"
+  },
   "Arkose Labs": {
     "cats": [
       16
@@ -6554,6 +7555,63 @@
     ],
     "saas": true,
     "website": "https://www.arkoselabs.com"
+  },
+  "Arlo": {
+    "cats": [
+      72
+    ],
+    "description": "Arlo is an event management tool that helps organize, schedule, and track events.",
+    "headers": {
+      "Content-Security-Policy-Report-Only": "\\.arlocdn\\.net"
+    },
+    "icon": "Arlo.svg",
+    "js": {
+      "ArloST.apiClient": "",
+      "ArloStarterTemplate": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://www.arlo.co"
+  },
+  "Armin": {
+    "cats": [
+      53
+    ],
+    "description": "Armin is a customer experience software solution for ecommerce that centralizes interaction data, supports service management, and helps maintain online operations.",
+    "icon": "Armin.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "\\.chatarmin\\.com/"
+    ],
+    "website": "https://chatarmin.com"
+  },
+  "Arnica": {
+    "cats": [
+      53
+    ],
+    "description": "Arnica is a CRM system that consolidates customer relationship processes into a single platform.",
+    "icon": "Arnica.svg",
+    "js": {
+      "arnicaBooking.init": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.arnica\\.pro"
+    ],
+    "website": "https://arnica.pro"
   },
   "AroSoftware": {
     "cats": [
@@ -6631,6 +7689,28 @@
     ],
     "website": "https://www.artschema.net"
   },
+  "ArtPlacer": {
+    "cats": [
+      32
+    ],
+    "cookies": {
+      "artplacer_session": ""
+    },
+    "description": "ArtPlacer is a marketing tool designed to support growth in art businesses by enhancing visibility and promotional efforts.",
+    "icon": "Artplacer.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "requires": [
+      "Shopify"
+    ],
+    "saas": true,
+    "scripts": [
+      "shop-app\\.artplacer\\.com"
+    ],
+    "website": "https://www.artplacer.com"
+  },
   "ArtiBot": {
     "cats": [
       52,
@@ -6682,6 +7762,18 @@
     ],
     "website": "https://jfrog.com/open-source/#os-arti"
   },
+  "Artifi": {
+    "cats": [
+      6
+    ],
+    "description": "Artifi is an ecommerce product customization platform for configuring complex products, enforcing business rules, and supporting online ordering.",
+    "icon": "Artifi.svg",
+    "saas": true,
+    "scripts": [
+      "designer\\.artifi\\.net"
+    ],
+    "website": "https://www.artifilabs.com"
+  },
   "Artplayer.js": {
     "cats": [
       14
@@ -6693,6 +7785,23 @@
     },
     "oss": true,
     "website": "https://artplayer.org"
+  },
+  "ArtsAI": {
+    "cats": [
+      36
+    ],
+    "description": "ArtsAI is an AI-driven advertising attribution and measurement platform that tracks campaign performance via its arttrk.com pixel.",
+    "dom": [
+      "img[src*=\"arttrk.com/pixel\"]"
+    ],
+    "html": [
+      "arttrk\\.com/pixel"
+    ],
+    "icon": "ArtsAI.png",
+    "website": "https://artsai.com",
+    "xhr": [
+      "arttrk\\.com"
+    ]
   },
   "Aruba.it": {
     "cats": [
@@ -6761,6 +7870,27 @@
       "recurring"
     ],
     "website": "https://sndigitalhub.com"
+  },
+  "Aryeo": {
+    "cats": [
+      95
+    ],
+    "description": "Aryeo is an all-in-one platform designed to manage, deliver, and organize media for real estate photographers.",
+    "icon": "Aryeo.svg",
+    "js": {
+      "ARYEO_COMPANY_API_V1_BASE_URL": "",
+      "ARYEO_ENVIRONMENT": ""
+    },
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "\\.aryeo\\.com"
+    ],
+    "website": "https://www.aryeo.com"
   },
   "Asana": {
     "cats": [
@@ -6906,6 +8036,44 @@
     "saas": true,
     "website": "https://www.ashop.com.au"
   },
+  "AsisteClick": {
+    "cats": [
+      52
+    ],
+    "description": "AsisteClick is a customer service solution that uses chatbots and an omnichannel platform to streamline support across multiple communication channels.",
+    "icon": "AsisteClick.svg",
+    "js": {
+      "loadAsisteClick": ""
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.asisteclick\\.com"
+    ],
+    "website": "https://asisteclick.com"
+  },
+  "AskHandle": {
+    "cats": [
+      47
+    ],
+    "description": "AskHandle is a platform that enables the creation of custom AI agents in minutes using user data and requirements, without requiring coding.",
+    "icon": "AskHandle.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "dashboard\\.askhandle\\.com"
+    ],
+    "website": "https://www.askhandle.com"
+  },
   "AskNicely": {
     "cats": [
       90
@@ -6986,6 +8154,41 @@
     },
     "saas": true,
     "website": "https://aspin.co.uk"
+  },
+  "Aspio": {
+    "cats": [
+      93
+    ],
+    "description": "Aspio is a platform that streamlines bookings and manages sales.",
+    "icon": "Aspio.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "requires": [
+      "WordPress"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "/aspio-io-customer/public/js/aspio-io-customer-public\\.js"
+    ],
+    "website": "https://aspio.io"
+  },
+  "Assemble": {
+    "cats": [
+      51
+    ],
+    "description": "Assemble is a website builder designed for creating and managing film-related websites.",
+    "icon": "Assemble.svg",
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "cdn\\.assemble\\.me"
+    ],
+    "website": "https://assemble.me"
   },
   "Assertive Yield": {
     "cats": [
@@ -7178,6 +8381,33 @@
     ],
     "website": "https://www.athenasearch.io"
   },
+  "Athos Commerce": {
+    "cats": [
+      29
+    ],
+    "description": "Athos Commerce is a site search and merchandising platform designed to help ecommerce.",
+    "icon": "Athos Commerce.svg",
+    "js": {
+      "SearchSpring": "",
+      "SearchSpringConf": "",
+      "SearchSpringInit": "",
+      "klevu.version": "([\\d\\.]+)\\;version:\\1",
+      "klevu_apiKey": "",
+      "klevu_layout": "",
+      "klevu_sessionId": "",
+      "sendKlevuAnalytics": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.searchspring\\.net",
+      "js\\.klevu\\.\\w+/klevu-js-v([\\d.]+)\\;version:\\1"
+    ],
+    "website": "https://athoscommerce.com/"
+  },
   "Atlasmic": {
     "cats": [
       52
@@ -7223,6 +8453,21 @@
       "com\\.atlassian\\.bitbucket"
     ],
     "website": "https://www.atlassian.com/software/bitbucket/overview/"
+  },
+  "Atlassian Cloud": {
+    "cats": [
+      47
+    ],
+    "description": "Atlassian Cloud is the hosted platform behind Atlassian products such as Jira, Confluence and Bitbucket.",
+    "dns": {
+      "TXT": [
+        "atlassian-domain-verification=",
+        "atlassian-sending-domain-verification="
+      ]
+    },
+    "icon": "Atlassian.svg",
+    "saas": true,
+    "website": "https://www.atlassian.com"
   },
   "Atlassian Confluence": {
     "cats": [
@@ -7366,6 +8611,17 @@
     ],
     "website": "https://www.attentivemobile.com"
   },
+  "AttractROI": {
+    "cats": [
+      32
+    ],
+    "description": "AttractROI is a service that provides tools and resources to help businesses convert potential customers into loyal clients.",
+    "saas": true,
+    "scripts": [
+      "app\\.attractroi\\.com"
+    ],
+    "website": "https://attractroi.com"
+  },
   "Attracta": {
     "cats": [
       54
@@ -7464,6 +8720,23 @@
     ],
     "icon": "Audiohook.svg",
     "website": "https://www.audiohook.com"
+  },
+  "Audion": {
+    "cats": [
+      36
+    ],
+    "description": "Audion is a digital audio advertising company; its Audion360 podcast player is embedded on publisher pages and loads from 360.audion.fm.",
+    "dom": [
+      "#audion360-podcast-player-init, .audion-reader"
+    ],
+    "icon": "Audion.png",
+    "scriptSrc": [
+      "\\.360\\.audion\\.fm/"
+    ],
+    "website": "https://www.audion.fm",
+    "xhr": [
+      "\\.audion\\.fm"
+    ]
   },
   "Auglio": {
     "cats": [
@@ -7732,6 +9005,20 @@
     ],
     "website": "https://autoconf.com.br"
   },
+  "Autodesk": {
+    "cats": [
+      19
+    ],
+    "description": "Autodesk provides design, engineering and construction software.",
+    "dns": {
+      "TXT": [
+        "autodesk-domain-verification="
+      ]
+    },
+    "icon": "Autodesk.svg",
+    "saas": true,
+    "website": "https://www.autodesk.com"
+  },
   "Autoketing": {
     "cats": [
       32
@@ -7767,6 +9054,22 @@
     ],
     "website": "https://apps.shopify.com/product-reviews-autoketing"
   },
+  "Automabots": {
+    "cats": [
+      53
+    ],
+    "description": "Automabots is an automated intelligent workforce designed to match home buyers with suitable properties.",
+    "icon": "Automabots.svg",
+    "js": {
+      "automabots.appRoot": "",
+      "automabotsWebpackJsonp": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "\\.automabots\\.com"
+    ],
+    "website": "https://automabots.com"
+  },
   "Automatad": {
     "cats": [
       36
@@ -7777,6 +9080,60 @@
       "//go\\.automatad\\.com/"
     ],
     "website": "https://automatad.com/"
+  },
+  "AutomatePro": {
+    "cats": [
+      10
+    ],
+    "description": "AutomatePro is a workflow automation platform that streamlines routine business processes.",
+    "icon": "AutomatePro.svg",
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "app\\.automatepro\\.ai"
+    ],
+    "website": "https://automatepro.ai"
+  },
+  "AutomateWoo": {
+    "cats": [
+      32
+    ],
+    "description": "AutomateWoo is a marketing automation plugin for WooCommerce that enables online stores to create automated workflows for emails, follow-ups, and customer engagement.",
+    "dom": [
+      "link#automatewoo-birthdays-css"
+    ],
+    "icon": "AutomateWoo.svg",
+    "js": {
+      "automatewoo_presubmit_params": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "requires": [
+      "WooCommerce"
+    ],
+    "saas": true,
+    "website": "https://automatewoo.com"
+  },
+  "Automated Growth": {
+    "cats": [
+      32
+    ],
+    "description": "Automated Growth is a platform offering AI and automation tools designed to streamline business operations.",
+    "icon": "AutomatedGrowth.svg",
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "app\\.automatedgrowthagency\\.com"
+    ],
+    "website": "https://automatedgrowthagency.com"
   },
   "Automatic Members": {
     "cats": [
@@ -8027,6 +9384,40 @@
     "saas": true,
     "website": "https://www.avanser.com"
   },
+  "AvantisVideo": {
+    "cats": [
+      36
+    ],
+    "icon": "AvantisVideo.png",
+    "js": {
+      "avantisJS": ""
+    },
+    "scripts": [
+      "//cdn\\.avantisvideo\\.com"
+    ],
+    "website": "https://www.avantisvideo.com"
+  },
+  "Avasam": {
+    "cats": [
+      6
+    ],
+    "description": "Avasam is a platform that provides dropship suppliers with channel integration and automation tools to connect and manage online stores.",
+    "headers": {
+      "Host": "app\\.avasam\\.com",
+      "X-Forwarded-Host": "app\\.avasam\\.com"
+    },
+    "icon": "Avasam.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "app\\.avasam\\.com"
+    ],
+    "website": "https://www.avasam.com"
+  },
   "Avasize": {
     "cats": [
       5
@@ -8036,6 +9427,51 @@
       "^https?://cdn\\.avasize\\.com/"
     ],
     "website": "https://www.avasize.com"
+  },
+  "Avature": {
+    "cats": [
+      101
+    ],
+    "description": "Avature is a talent acquisition and talent management platform that provides solutions for recruitment, onboarding, and employee engagement.",
+    "icon": "Avature.svg",
+    "meta": {
+      "avature.portal.id": "",
+      "avature.portal.name": ""
+    },
+    "pricing": [
+      "poa",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://www.avature.net"
+  },
+  "AvidAI": {
+    "cats": [
+      32
+    ],
+    "description": "AvidAI is a marketing platform that uses artificial intelligence to convert digital window-shoppers through automated campaigns, A/B testing, and personalized content optimization.",
+    "icon": "AvidAI.svg",
+    "saas": true,
+    "scripts": [
+      "app\\.getavid\\.ai"
+    ],
+    "website": "https://www.getavid.ai"
+  },
+  "AvidTrak": {
+    "cats": [
+      10
+    ],
+    "description": "AvidTrak is software for call tracking, recording, and analytics, designed to monitor phone performance, log conversations, and provide insights from call data.",
+    "icon": "AvidTrak.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "avidtrak\\.com/"
+    ],
+    "website": "https://avidtrak.com"
   },
   "Avis Verifies": {
     "cats": [
@@ -8638,6 +10074,16 @@
     "oss": true,
     "website": "https://animejs.com/"
   },
+  "audienzz": {
+    "cats": [
+      1
+    ],
+    "icon": "audienzz.png",
+    "js": {
+      "audienzz": ""
+    },
+    "website": "https://audienzz.ch"
+  },
   "augmented-ui": {
     "cats": [
       66
@@ -8672,6 +10118,24 @@
     ],
     "website": "https://www.authorize.net"
   },
+  "authorized.by": {
+    "cats": [
+      69
+    ],
+    "description": "authorized.by is a service that enables shops to verify products and confirm their authenticity.",
+    "icon": "authorizedby.svg",
+    "pricing": [
+      "freemium",
+      "mid",
+      "payg",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.authorized\\.by"
+    ],
+    "website": "https://www.authorized.by"
+  },
   "autoComplete.js": {
     "cats": [
       59
@@ -8683,5 +10147,24 @@
       "@tarekraafat/autocomplete\\.js@([\\d\\.]+)/\\;version:\\1"
     ],
     "website": "https://tarekraafat.github.io/autoComplete.js"
+  },
+  "autoship": {
+    "cats": [
+      6
+    ],
+    "description": "autoship is a feature that lets customers schedule recurring orders and receive savings, enabling merchants to create automated repeat purchases and manage scheduled orders.",
+    "icon": "autoship.svg",
+    "js": {
+      "AUTOSHIP_AJAX_URL": "",
+      "AUTOSHIP_API_URL": "",
+      "AUTOSHIP_SITE_URL": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://autoship.cloud"
   }
 }

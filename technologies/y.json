@@ -1,4 +1,17 @@
 {
+  "YM Cart": {
+    "cats": [
+      6
+    ],
+    "description": "Ymcart is a cross-border ecommerce platform providing a one-stop SaaS system for building independent online stores, primarily supporting Chinese ecommerce sellers.",
+    "icon": "YMCart.svg",
+    "js": {
+      "exec_ymcart_collect": "",
+      "ymcartDataLayer": ""
+    },
+    "saas": true,
+    "website": "https://ymcart.com"
+  },
   "YMQ Product Options Variant Option": {
     "cats": [
       100
@@ -33,6 +46,26 @@
     ],
     "saas": true,
     "website": "https://www.ynap.com/pages/about-us/what-we-do/monobrand/"
+  },
+  "YOAPress": {
+    "cats": [
+      51
+    ],
+    "description": "YOAPress is a SaaS platform that provides website building solutions tailored for real estate professionals.",
+    "dom": [
+      "link[href*='//api.yoa.ca']"
+    ],
+    "icon": "YOAPress.svg",
+    "js": {
+      "yoa_cache_clear": "",
+      "yoa_gallary": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://yoapress.com"
   },
   "YUI": {
     "cats": [
@@ -92,6 +125,20 @@
       "apps\\.yachtsys\\.com/"
     ],
     "website": "https://www.yachtsys.com"
+  },
+  "Yahoo": {
+    "cats": [
+      19
+    ],
+    "description": "Yahoo domain verification, used to prove ownership of a domain to Yahoo services.",
+    "dns": {
+      "TXT": [
+        "yahoo-verification-key="
+      ]
+    },
+    "icon": "Yahoo.svg",
+    "saas": true,
+    "website": "https://www.yahoo.com"
   },
   "Yahoo Advertising": {
     "cats": [
@@ -450,6 +497,21 @@
     },
     "website": "https://www.yektanet.com"
   },
+  "Yell eCommerce": {
+    "cats": [
+      6
+    ],
+    "description": "Yell eCommerce is a service providing eCommerce website design focused on attracting customers and increasing sales.",
+    "icon": "YelleCommerce.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "business\\.yell\\.com"
+    ],
+    "website": "https://business.yell.com/features/websites/ecommerce/"
+  },
   "Yelp Reservations": {
     "cats": [
       93
@@ -543,6 +605,26 @@
     ],
     "website": "https://github.com/elbywan/yett"
   },
+  "Yever": {
+    "cats": [
+      41
+    ],
+    "description": "Yever is a digital payment and checkout platform that enables secure online transactions for businesses and customers.",
+    "icon": "Yever.svg",
+    "js": {
+      "currentUrlYever": "",
+      "getUtmsUrlYever": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "api\\.yever\\.com\\.br"
+    ],
+    "website": "https://www.yever.com.br"
+  },
   "Yext": {
     "cats": [
       29,
@@ -628,6 +710,21 @@
       "yii(?:\\.|)?(?:validation|activeform)\\.js"
     ],
     "website": "https://www.yiiframework.com"
+  },
+  "Yo!Coach": {
+    "cats": [
+      21
+    ],
+    "description": "Yo!Coach is a tutoring and consultation platform designed to connect learners with experts for one-on-one sessions.",
+    "headers": {
+      "Set-Cookie": "\\.yo-coach\\.com"
+    },
+    "icon": "Yo!Coach.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://www.yo-coach.com"
   },
   "YoPlanning": {
     "cats": [
@@ -729,6 +826,18 @@
     ],
     "website": "https://www.yodel.co.uk/"
   },
+  "YogaTrail": {
+    "cats": [
+      53
+    ],
+    "description": "YogaTrail is a software platform for managing yoga businesses.",
+    "icon": "YogaTrail.svg",
+    "saas": true,
+    "scriptSrc": [
+      "widget\\.yogatrail\\.com"
+    ],
+    "website": "https://www.buzzwoo.de/projekte-kunden/yogatrail"
+  },
   "Yola": {
     "cats": [
       51
@@ -745,6 +854,21 @@
       "\\.yola(?:cdn)?\\.(?:net|com)/"
     ],
     "website": "https://www.yola.com"
+  },
+  "Yomdel": {
+    "cats": [
+      52
+    ],
+    "description": "Yomdel is a fully managed live chat service that handles website conversations and delivers qualified sales leads directly to businesses.",
+    "icon": "Yomdel.svg",
+    "saas": true,
+    "scriptSrc": [
+      "clients\\.yomdel\\.com/"
+    ],
+    "scripts": [
+      "clients\\.yomdel\\.com/"
+    ],
+    "website": "https://www.yomdel.com"
   },
   "Yonder": {
     "cats": [
@@ -975,6 +1099,42 @@
     "saas": true,
     "website": "https://youcanpay.com"
   },
+  "YouDraw": {
+    "cats": [
+      6
+    ],
+    "description": "YouDraw is a Brazilian ecommerce and print-on-demand platform with hosted storefronts (YD Store).",
+    "headers": {
+      "X-Generator": "^YouDraw"
+    },
+    "icon": "YouDraw.png",
+    "meta": {
+      "generator": "^YouDraw"
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://youdraw.com.br"
+  },
+  "YouLead": {
+    "cats": [
+      32
+    ],
+    "description": "YouLead is a sales and marketing automation system from Poland that helps businesses manage leads, streamline customer engagement, and optimize marketing workflows through integrated digital tools.",
+    "icon": "YouLead.svg",
+    "js": {
+      "YouLeadDynamicContent": "",
+      "YouLeadHtmlBlocks": ""
+    },
+    "saas": true,
+    "scripts": [
+      "\\.youlead\\.pl"
+    ],
+    "website": "https://www.youlead.pl"
+  },
   "YouPay": {
     "cats": [
       100
@@ -1048,6 +1208,27 @@
     "saas": true,
     "website": "https://youform.com"
   },
+  "YourGPT": {
+    "cats": [
+      47
+    ],
+    "description": "YourGPT is a platform that provides customizable AI and GPT tools, enabling the integration of large language models for diverse operational needs and supporting more efficient business processes.",
+    "icon": "YourGPT.svg",
+    "js": {
+      "$yourgptChatbot": "",
+      "YOURGPT_WIDGET_UID": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "widget\\.yourgpt\\.ai"
+    ],
+    "website": "https://yourgpt.ai"
+  },
   "Youzan": {
     "cats": [
       6
@@ -1063,6 +1244,21 @@
       "m\\.youzan\\.com"
     ],
     "website": "https://www.youzan.com"
+  },
+  "Yuno": {
+    "cats": [
+      41
+    ],
+    "description": "Yuno is a global payment orchestrator used by checkout platforms to optimize payment processing and enhance transaction performance.",
+    "icon": "Yuno.svg",
+    "js": {
+      "Yuno.threeDSecure": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "sdk-web\\.y\\.uno"
+    ],
+    "website": "https://y.uno/"
   },
   "YunoHost": {
     "cats": [
@@ -1094,6 +1290,17 @@
       "\\.yupopstorecdn\\.com"
     ],
     "website": "https://yupop.com"
+  },
+  "Yxper": {
+    "cats": [
+      10
+    ],
+    "description": "Yxper is a platform that delivers real-time business analytics and insights to help organizations monitor performance, optimize operations, and enhance customer experience.",
+    "saas": true,
+    "scripts": [
+      "analytics\\.yxper\\.com"
+    ],
+    "website": "https://yxper.com"
   },
   "yellow.ai": {
     "cats": [

@@ -1,4 +1,17 @@
 {
+  "10to8": {
+    "cats": [
+      72
+    ],
+    "html": [
+      "<a [^>]*id=\"TTE[^\"]"
+    ],
+    "icon": "10to8.png",
+    "website": "https://10to8.com/",
+    "xhr": [
+      "10to8\\.com"
+    ]
+  },
   "11Sight": {
     "cats": [
       52,
@@ -113,6 +126,23 @@
     "icon": "30namaPlayer.png",
     "website": "https://30nama.com/"
   },
+  "321 CMS": {
+    "cats": [
+      1
+    ],
+    "description": "321 CMS is a content management system that enables users to create and manage websites without requiring coding knowledge.",
+    "icon": "321CMS.svg",
+    "meta": {
+      "author": "^321 CREATIVE CREW"
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://www.321web.cz"
+  },
   "33Across": {
     "cats": [
       36
@@ -151,6 +181,16 @@
       "low"
     ],
     "website": "https://www.34sp.com"
+  },
+  "3Q": {
+    "cats": [
+      14
+    ],
+    "icon": "3Q.png",
+    "scripts": [
+      "3qsdn\\.com"
+    ],
+    "website": "https://3q.video"
   },
   "4-Tell": {
     "cats": [
@@ -232,6 +272,16 @@
       "poa"
     ],
     "website": "https://4partners.io/en/4p-cms"
+  },
+  "4w MarketPlace for Publishers": {
+    "cats": [
+      36
+    ],
+    "icon": "4wmarketplace.png",
+    "scripts": [
+      "cdn\\.feed\\.4wnet\\.com"
+    ],
+    "website": "http://www.4wmarketplace.com/"
   },
   "51.LA": {
     "cats": [
@@ -407,6 +457,26 @@
     ],
     "website": "https://91app.com"
   },
+  "99minds": {
+    "cats": [
+      84
+    ],
+    "description": "99minds is an online platform for managing and scaling gift cards, store credit, digital wallets, and loyalty programs.",
+    "icon": "99minds.svg",
+    "js": {
+      "_99mindsDataLayer": ""
+    },
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "\\.99minds\\.io"
+    ],
+    "website": "https://www.99minds.io"
+  },
   "<model-viewer>": {
     "cats": [
       105
@@ -446,5 +516,15 @@
       "//unpkg\\.com/hyperscript\\.org@([\\d\\.]+)\\;version:\\1"
     ],
     "website": "https://hyperscript.org"
+  },
+  "|related| Natív Hirdetés Kft": {
+    "cats": [
+      36
+    ],
+    "icon": "related.png",
+    "scripts": [
+      "//related\\.hu"
+    ],
+    "website": "https://related.hu"
   }
 }

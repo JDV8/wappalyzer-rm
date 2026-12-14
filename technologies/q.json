@@ -230,6 +230,62 @@
     ],
     "website": "https://qooqie.com"
   },
+  "QoreAI": {
+    "cats": [
+      1
+    ],
+    "description": "QoreAI is an all-in-one collaboration operating system designed for the automotive industry.",
+    "icon": "QoreAI.svg",
+    "js": {
+      "QoreAI.execute": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.qoreai\\.com"
+    ],
+    "website": "https://www.qoreai.com"
+  },
+  "Qorfechi": {
+    "cats": [
+      1,
+      6,
+      51
+    ],
+    "description": "Qorfechi is a hosted website builder and CMS from Iran with online store, CRM, booking and online course modules.",
+    "headers": {
+      "X-Powered-By": "^QorfeChi$"
+    },
+    "icon": "Qorfechi.svg",
+    "js": {
+      "Qorfechi.platform": "^Qorfechi$"
+    },
+    "meta": {
+      "generator": "^QorfeChi$"
+    },
+    "saas": true,
+    "website": "https://qorfechi.com"
+  },
+  "Qpien": {
+    "cats": [
+      52
+    ],
+    "description": "Qpien is a SaaS platform that provides multi-channel customer communication management with AI reply automation, smart inbox, call center integration, and workflow orchestration.",
+    "icon": "Qpien.svg",
+    "js": {
+      "QpienWidget": "",
+      "qpienIframeAction": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://qpien.com"
+  },
   "Qshop": {
     "cats": [
       6
@@ -267,6 +323,21 @@
       "/qsmz-scripttag/qstomizer_st(?:\\.min)?\\.js"
     ],
     "website": "https://www.qstomizer.com"
+  },
+  "Quadran": {
+    "cats": [
+      92
+    ],
+    "description": "Quadran is a real-time end-user monitoring and performance analysis tool.",
+    "icon": "Quadran.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "tracker\\.quadran\\.eu"
+    ],
+    "website": "https://www.quadran.eu"
   },
   "Qualaroo": {
     "cats": [
@@ -312,6 +383,21 @@
     ],
     "website": "https://www.qualified.com"
   },
+  "Qualitando": {
+    "cats": [
+      73
+    ],
+    "description": "Qualitando is an Italian customer satisfaction widget designed to collect, measure, and analyze user feedback to support service quality evaluation and improvement.",
+    "icon": "Qualitando.svg",
+    "saas": true,
+    "scriptSrc": [
+      "\\.qualitando\\.com"
+    ],
+    "scripts": [
+      "\\.qualitando\\.com"
+    ],
+    "website": "https://www.qualitando.com"
+  },
   "Qualitelis": {
     "cats": [
       90
@@ -326,6 +412,22 @@
     },
     "saas": true,
     "website": "https://www.qualitelis.septeo.com"
+  },
+  "Quality Unit Help Desk": {
+    "cats": [
+      52
+    ],
+    "description": "Quality Unit Help Desk is a customer support and help desk software designed to manage and streamline customer service operations.",
+    "icon": "QualityUnitHelpDesk.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "\\.qualityunit\\.liveagent"
+    ],
+    "website": "https://www.qualityunit.com"
   },
   "Qualtrics": {
     "cats": [
@@ -345,6 +447,21 @@
       "\\.qualtrics\\.com/"
     ],
     "website": "https://www.qualtrics.com"
+  },
+  "Qualva": {
+    "cats": [
+      52
+    ],
+    "description": "Qualva is a chatbot platform designed to deliver consistent, user-focused interaction and support across various applications.",
+    "icon": "Qualva.svg",
+    "js": {
+      "qualva.Widget": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "form\\.qualva\\.com"
+    ],
+    "website": "https://qualva.com"
   },
   "Quandoo": {
     "cats": [
@@ -442,6 +559,16 @@
       "cdn\\.quantummetric\\.com"
     ],
     "website": "https://www.quantummetric.com/"
+  },
+  "Quantyoo": {
+    "cats": [
+      76
+    ],
+    "html": [
+      "https://quantyoo\\.de"
+    ],
+    "icon": "Quantyoo.png",
+    "website": "https://quantyoo.de"
   },
   "Quarto": {
     "cats": [
@@ -743,6 +870,21 @@
     ],
     "website": "https://getquick.link/"
   },
+  "Quicksprout": {
+    "cats": [
+      92
+    ],
+    "description": "Quicksprout is a website optimization service focused on improving site performance and user engagement.",
+    "icon": "Quicksprout.svg",
+    "js": {
+      "_QS.CDN": "cdn\\.quicksprout\\.com"
+    },
+    "saas": true,
+    "scripts": [
+      "cdn\\.quicksprout\\.com"
+    ],
+    "website": "https://www.quicksprout.com"
+  },
   "Quicktext": {
     "cats": [
       52
@@ -850,6 +992,26 @@
       "api\\.quixchat\\.com/assets/js/quixchat\\.js\\?ver=(\\d+\\.\\d+)(?:\\.\\d+)*\\;version:\\1"
     ],
     "website": "https://quixchat.com"
+  },
+  "Quizitri": {
+    "cats": [
+      32
+    ],
+    "description": "Quizitri is a tool for creating unlimited quizzes aimed at increasing conversions, website traffic, lead generation, and sales.",
+    "icon": "Quizitri.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "onetime"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.quizitri\\.com"
+    ],
+    "scripts": [
+      "app\\.quizitri\\.com"
+    ],
+    "website": "https://www.quizitri.com"
   },
   "Qukasoft": {
     "cats": [

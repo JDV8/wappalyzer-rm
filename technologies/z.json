@@ -60,6 +60,40 @@
     ],
     "website": "https://zabbix.com"
   },
+  "Zad": {
+    "cats": [
+      6
+    ],
+    "description": "Zad is an ecommerce platform designed to enable setup and management of secure online stores for businesses and entrepreneurs.",
+    "icon": "Zad.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "zad\\.nyc3\\.digitaloceanspaces"
+    ],
+    "website": "https://zad.gg"
+  },
+  "Zadarma": {
+    "cats": [
+      30
+    ],
+    "description": "Zadarma is a VoIP service that provides cloud-based voice communications for businesses, supporting internet calling, virtual phone numbers, and call management features.",
+    "icon": "Zadarma.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "my\\.zadarma\\.com"
+    ],
+    "website": "https://zadarma.com"
+  },
   "Zakeke": {
     "cats": [
       76
@@ -176,6 +210,18 @@
     ],
     "website": "https://www.zalify.com"
   },
+  "Zammad": {
+    "cats": [
+      13
+    ],
+    "description": "Zammad is a web-based, open-source support and ticketing system designed for managing user inquiries and organizing customer service workflows.",
+    "dom": [
+      "script[id*='zammad_form_script']"
+    ],
+    "icon": "Zammad.svg",
+    "saas": true,
+    "website": "https://zammad.org"
+  },
   "Zammit": {
     "cats": [
       6
@@ -207,6 +253,24 @@
     ],
     "website": "https://zanox.com"
   },
+  "Zapier": {
+    "cats": [
+      47
+    ],
+    "description": "Zapier is a workflow automation platform that connects apps and services to build automated workflows (Zaps) without code. The zapier-domain-verification-challenge TXT record confirms domain ownership for Zapier services.",
+    "dns": {
+      "TXT": [
+        "zapier-domain-verification-challenge="
+      ]
+    },
+    "icon": "Zapier.svg",
+    "pricing": [
+      "payg",
+      "freemium"
+    ],
+    "saas": true,
+    "website": "https://zapier.com"
+  },
   "Zapiet": {
     "cats": [
       6
@@ -226,6 +290,27 @@
       "app\\.zapiet\\.com"
     ],
     "website": "https://www.zapiet.com"
+  },
+  "Zapnito": {
+    "cats": [
+      32
+    ],
+    "description": "Zapnito is a platform that enables B2B organizations to manage and scale digital engagement, education, and community-driven growth through integrated content and experience tools.",
+    "icon": "Zapnito.svg",
+    "js": {
+      "webpackChunkzapnito_web": "",
+      "zapnito.abilities": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "\\.zapnito\\.com"
+    ],
+    "website": "https://zapnito.com"
   },
   "Zarla": {
     "cats": [
@@ -312,6 +397,23 @@
     "saas": true,
     "website": "https://www.zeemaps.com"
   },
+  "Zeeg": {
+    "cats": [
+      72
+    ],
+    "description": "Zeeg is an appointment-scheduling platform whose booking widgets are embedded via assets.zeeg.me.",
+    "icon": "Zeeg.png",
+    "js": {
+      "Zeeg": ""
+    },
+    "scriptSrc": [
+      "assets\\.zeeg\\.me/embed\\.min\\.js"
+    ],
+    "website": "https://zeeg.me",
+    "xhr": [
+      "(?:api|assets|uploads|page-analytics)\\.zeeg\\.me"
+    ]
+  },
   "Zeleris": {
     "cats": [
       99
@@ -353,6 +455,71 @@
       "\\.zenplanner\\.com/"
     ],
     "website": "https://zenplanner.com"
+  },
+  "ZenBasket": {
+    "cats": [
+      6
+    ],
+    "cookies": {
+      "zenbasket_session": ""
+    },
+    "description": "ZenBasket is a modern e-commerce website builder that allows users to create, customize, and manage online stores with drag-and-drop features and integrated payment solutions.",
+    "dom": {
+      "img[src*='getzenbasket.com']": {
+        "attributes": {
+          "src": "(?:cdn\\.|assets\\.|[a-z]{2}\\.images\\.)getzenbasket\\.com\\;confidence:50"
+        }
+      },
+      "link[href*='getzenbasket.com']": {
+        "attributes": {
+          "href": "(?:cdn\\.|assets\\.|[a-z]{2}\\.images\\.)getzenbasket\\.com\\;confidence:50"
+        }
+      }
+    },
+    "icon": "ZenBasket.svg",
+    "js": {
+      "ZenBasket": ";confidence:25",
+      "ZenBasketApp": "",
+      "ZenBasketStore": ""
+    },
+    "meta": {
+      "generator": "ZenBasket\\;confidence:50",
+      "zenbasket-platform": ""
+    },
+    "pricing": [
+      "low",
+      "mid",
+      "recurring",
+      "freemium"
+    ],
+    "saas": true,
+    "scripts": [
+      "\\.getzenbasket\\.com/"
+    ],
+    "url": [
+      "^https?//.+\\.getzenbasket\\.com"
+    ],
+    "website": "https://getzenbasket.com",
+    "xhr": [
+      "\\.getzenbasket\\.com"
+    ]
+  },
+  "ZenMaid": {
+    "cats": [
+      72
+    ],
+    "description": "ZenMaid is a residential cleaning scheduling software that helps manage appointments.",
+    "icon": "ZenMaid.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "app\\.zenmaid\\.com"
+    ],
+    "website": "https://get.zenmaid.com"
   },
   "Zenbooker": {
     "cats": [
@@ -483,6 +650,23 @@
     ],
     "website": "https://www.zendesk.com/platform/conversations"
   },
+  "Zendesk Widget": {
+    "cats": [
+      5
+    ],
+    "dom": [
+      "script#ze-snippet"
+    ],
+    "icon": "Zendesk Widget.png",
+    "js": {
+      "zEACLoaded": "",
+      "zEmbed": ""
+    },
+    "scriptSrc": [
+      "static\\.zdassets\\.com/ekr/snippet\\.js"
+    ],
+    "website": "https://developer.zendesk.com"
+  },
   "Zenfolio": {
     "cats": [
       7
@@ -493,6 +677,22 @@
       "Zenfolio": ""
     },
     "website": "https://zenfolio.com"
+  },
+  "Zenler": {
+    "cats": [
+      21
+    ],
+    "description": "Zenler is a course creation platform that combines live classes, webinars, community building, and marketing tools in one system.",
+    "icon": "Zenler.svg",
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "webtracker\\.newzenler\\.com"
+    ],
+    "website": "https://www.newzenler.com"
   },
   "Zenoti": {
     "cats": [
@@ -524,6 +724,18 @@
       "widget\\.zenrez\\.com/"
     ],
     "website": "https://zenrez.com"
+  },
+  "Zensical": {
+    "cats": [
+      4
+    ],
+    "description": "Zensical is an open-source platform that enables scalable technical-writing systems designed to maintain uninterrupted workflow.",
+    "icon": "Zensical.svg",
+    "meta": {
+      "generator": "zensical-([\\d\\.]+)\\;version:\\1"
+    },
+    "oss": true,
+    "website": "https://zensical.org"
   },
   "Zentap": {
     "cats": [
@@ -613,6 +825,22 @@
     ],
     "website": "https://zeotap.com"
   },
+  "Zepio": {
+    "cats": [
+      6
+    ],
+    "description": "Zepio is a platform that enables creating an online store with an integrated website and delivery system, requiring no coding.",
+    "headers": {
+      "X-Powered-By": "^Zepio$"
+    },
+    "icon": "Zepio.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://zepio.io"
+  },
   "Zeppelin": {
     "cats": [
       32
@@ -654,6 +882,24 @@
     ],
     "saas": true,
     "website": "https://www.zestmoney.in"
+  },
+  "Zestard": {
+    "cats": [
+      6
+    ],
+    "description": "Zestard is a provider of Shopify plugins, offering solutions that support ecommerce functionality and customization.",
+    "icon": "Zestard.svg",
+    "js": {
+      "$zestard_easy": ""
+    },
+    "requires": [
+      "Shopify"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "zestardshop\\.com/shopifyapp"
+    ],
+    "website": "https://www.zestardshop.com"
   },
   "Zeta Producer": {
     "cats": [
@@ -708,6 +954,18 @@
     ],
     "website": "https://www.zevi.ai"
   },
+  "Zevioo": {
+    "cats": [
+      32
+    ],
+    "description": "Zevioo is an AI-powered platform that helps ecommerce stores improve conversions, customer loyalty, and revenue through automated optimization and data-driven personalization.",
+    "icon": "Zevioo.svg",
+    "saas": true,
+    "scriptSrc": [
+      "zevioo\\.com/"
+    ],
+    "website": "https://zevioo.com"
+  },
   "Ziadah": {
     "cats": [
       6,
@@ -724,6 +982,26 @@
       "\\.ziadah\\.app/"
     ],
     "website": "https://www.ziadah.app"
+  },
+  "Ziber": {
+    "cats": [
+      21
+    ],
+    "description": "Ziber is an education platform that connects professionals, educators, and organizations involved in childcare and primary education through a centralized digital ecosystem.",
+    "icon": "Ziber.svg",
+    "js": {
+      "ZiberTracker.getTracker": ""
+    },
+    "meta": {
+      "generator": "^ZIBER$"
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://ziber.eu"
   },
   "Zid": {
     "cats": [
@@ -880,6 +1158,25 @@
     ],
     "website": "https://zipwp.com"
   },
+  "Zipchat": {
+    "cats": [
+      52
+    ],
+    "description": "Zipchat is an AI chatbot for ecommerce, designed to boost sales by automating customer interactions and assisting with purchasing decisions.",
+    "icon": "Zipchat.svg",
+    "js": {
+      "zipchatWidgetLoaded": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "app\\.zipchat\\.ai"
+    ],
+    "website": "https://zipchat.ai"
+  },
   "Zipify OCU": {
     "cats": [
       100
@@ -930,6 +1227,25 @@
     "icon": "Zipkin.png",
     "website": "https://zipkin.io/"
   },
+  "Zipleads": {
+    "cats": [
+      32
+    ],
+    "description": "Zipleads is a lead conversion platform that helps businesses capture, manage, and convert potential customers through automated lead tracking and engagement tools.",
+    "icon": "Zipleads.svg",
+    "meta": {
+      "author": "^ZipLeads$"
+    },
+    "pricing": [
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "app\\.zipleads\\.com\\.au"
+    ],
+    "website": "https://zipleads.com.au"
+  },
   "Zipteams": {
     "cats": [
       52
@@ -964,6 +1280,22 @@
       "c(?:reator)?\\.zmags\\.com/"
     ],
     "website": "https://www.creatorbyzmags.com"
+  },
+  "Znode": {
+    "cats": [
+      6
+    ],
+    "description": "Znode is a provider of enterprise .NET-based shopping cart systems for building and managing online commerce platforms.",
+    "icon": "Znode.svg",
+    "js": {
+      "ZnodeAjaxify": "",
+      "ZnodeBase": ""
+    },
+    "requires": [
+      "Microsoft ASP.NET"
+    ],
+    "saas": true,
+    "website": "https://www.znode.com"
   },
   "Zocdoc": {
     "cats": [
@@ -1171,6 +1503,37 @@
     ],
     "website": "https://www.getzola.org/"
   },
+  "Zola Planner": {
+    "cats": [
+      6
+    ],
+    "description": "Zola Planner is a wedding registry system that allows couples to manage gift selections, track contributions, and coordinate registry details in one centralized platform.",
+    "icon": "ZolaPlanner.svg",
+    "js": {
+      "ZolaWidget": "",
+      "zola.env": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "www\\.zola\\.com"
+    ],
+    "website": "https://www.zola.com/wedding-registry"
+  },
+  "Zonal Bookings": {
+    "cats": [
+      93
+    ],
+    "description": "Zonal Bookings is a reservations platform that enables hospitality businesses to centralize and manage all booking activities without charging commissions.",
+    "icon": "Zonal.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "\\.reservationDetails\\.zonalBookingReference"
+    ],
+    "website": "https://www.zonal.co.uk/products/bookings"
+  },
   "Zone.js": {
     "cats": [
       12
@@ -1221,6 +1584,34 @@
       "wp-content/plugins/zoodpay/(?:.+\\?ver=([\\d\\.]+))?\\;version:\\1"
     ],
     "website": "https://www.zoodpay.com"
+  },
+  "Zoom": {
+    "cats": [
+      19
+    ],
+    "description": "Zoom is a video conferencing and collaboration platform.",
+    "dns": {
+      "TXT": [
+        "^ZOOM_verify_",
+        "zoom-domain-verification="
+      ]
+    },
+    "icon": "Zoom.png",
+    "saas": true,
+    "website": "https://www.zoom.com"
+  },
+  "Zoomd": {
+    "cats": [
+      36
+    ],
+    "icon": "Zoomd.png",
+    "js": {
+      "Zoomd": ""
+    },
+    "scripts": [
+      "sphereup\\.com/zoomd"
+    ],
+    "website": "https://zoomd.com"
   },
   "Zoominfo": {
     "cats": [
@@ -1339,6 +1730,18 @@
     "saas": true,
     "website": "https://getzowie.com"
   },
+  "Zozi": {
+    "cats": [
+      72
+    ],
+    "description": "Zozi is a bookings widget and calendar used to manage reservations, availability, and scheduling.",
+    "icon": "Zozi.svg",
+    "saas": true,
+    "scriptSrc": [
+      "a\\.zozi\\.com"
+    ],
+    "website": "https://zozi.com"
+  },
   "Zozo": {
     "cats": [
       6
@@ -1379,6 +1782,22 @@
       "\\.zuberance\\.com/"
     ],
     "website": "https://zuberance.com"
+  },
+  "Zulip": {
+    "cats": [
+      52
+    ],
+    "description": "Zulip is a team chat platform that organizes conversations into topic-based threads to support asynchronous communication for distributed teams.",
+    "icon": "Zulip.svg",
+    "pricing": [
+      "recurring",
+      "freemium"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "zulip\\.futo\\.org"
+    ],
+    "website": "https://zulip.com/"
   },
   "Zuora": {
     "cats": [
@@ -1436,5 +1855,17 @@
       "/zwayam\\.min\\.js"
     ],
     "website": "https://www.zwayam.com"
+  },
+  "Zyratalk": {
+    "cats": [
+      90
+    ],
+    "description": "Zyratalk is a tool for handling customer conversations and managing reviews to support organized feedback tracking.",
+    "icon": "Zyratalk.svg",
+    "saas": true,
+    "scriptSrc": [
+      "\\.zyratalk\\.com"
+    ],
+    "website": "https://www.zyratalk.com"
   }
 }

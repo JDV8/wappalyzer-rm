@@ -1,4 +1,23 @@
 {
+  "B12": {
+    "cats": [
+      51
+    ],
+    "description": "B12 is an AI-powered website builder that automatically generates and customizes websites using machine learning to streamline design, content creation, and deployment.",
+    "icon": "B12.svg",
+    "js": {
+      "b12.banner": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "cdn\\.b12\\.io"
+    ],
+    "website": "https://www.b12.io"
+  },
   "B2C Europe": {
     "cats": [
       99
@@ -81,6 +100,97 @@
     },
     "oss": true,
     "website": "https://github.com/bigace"
+  },
+  "BIGLIST": {
+    "cats": [
+      75
+    ],
+    "description": "BIGLIST is an opt-in email newsletter system designed to collect, manage, and distribute email updates to subscribers.",
+    "icon": "BIGLIST.svg",
+    "meta": {
+      "author": "^BIGLIST Inc.$"
+    },
+    "saas": true,
+    "website": "https://www.biglist.com"
+  },
+  "BILLmanager": {
+    "cats": [
+      9
+    ],
+    "description": "BILLmanager is a hosting billing panel used to manage service provisioning, invoicing, and client accounts for hosting providers.",
+    "icon": "BILLmanager.svg",
+    "js": {
+      "binary": "/manager/billmgr",
+      "pageInfo.binary": "/billmgr"
+    },
+    "pricing": [
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://www.ispsystem.ru/billmanager-host"
+  },
+  "BITE": {
+    "cats": [
+      101
+    ],
+    "description": "BITE is an e-recruiting software platform that supports digital recruitment processes, including candidate sourcing, application management, and hiring workflow automation.",
+    "icon": "BITE.svg",
+    "js": {
+      "Bite.JobAdsLoaderFilterCreator": "",
+      "BiteJobsApiV5.BUILD": ""
+    },
+    "saas": true,
+    "website": "https://www.b-ite.de"
+  },
+  "BLAZE": {
+    "cats": [
+      6
+    ],
+    "description": "BLAZE is a cannabis software POS system for dispensaries and delivery services, offering integrated payment processing and a range of industry-rated features.",
+    "icon": "BLAZE.svg",
+    "saas": true,
+    "scripts": [
+      "gateway\\.blaze\\.me"
+    ],
+    "website": "https://www.blaze.me"
+  },
+  "BLiNK AI": {
+    "cats": [
+      72
+    ],
+    "description": "BLiNK AI is a platform that assists businesses in automating service scheduling and marketing operations for dealerships.",
+    "icon": "BLiNKAI.svg",
+    "js": {
+      "BlinkAI": "",
+      "blinkai.autoOpen": ""
+    },
+    "pricing": [],
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.blinkai\\.com"
+    ],
+    "website": "https://blinkai.com"
+  },
+  "BMT Micro": {
+    "cats": [
+      6
+    ],
+    "description": "BMT Micro is a provider of turnkey e-commerce solutions and order fulfillment services for digital and physical products.",
+    "icon": "BMTMicro.svg",
+    "js": {
+      "bmt_ShoppingCart": "",
+      "bmt_showcart": ""
+    },
+    "pricing": [
+      "payg",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "secure\\.bmtmicro\\.com"
+    ],
+    "website": "https://bmtmicro.com"
   },
   "BON Loyalty": {
     "cats": [
@@ -169,6 +279,48 @@
     ],
     "saas": true,
     "website": "https://www.bsmart.co.il/?utm_source=wappalyzer&utm_medium=referral"
+  },
+  "BSmartData": {
+    "cats": [
+      10
+    ],
+    "icon": "BSmartData.png",
+    "scripts": [
+      "pixel\\.bsmartdata\\.com"
+    ],
+    "website": "https://www.bsmartdata.com"
+  },
+  "BTOLEAD": {
+    "cats": [
+      32
+    ],
+    "description": "BTOLEAD is B2B lead generation software that enables businesses to identify and connect with potential customers.",
+    "icon": "BTOLEAD.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "track\\.btolead\\.it"
+    ],
+    "website": "https://btolead.it"
+  },
+  "BUROGU": {
+    "cats": [
+      11
+    ],
+    "description": "Burogu is a no-code platform that enables users to create and manage blogs.",
+    "dom": [
+      "link[href*='stats.burogu.pro']"
+    ],
+    "icon": "BUROGU.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://burogu.pro"
   },
   "Babel": {
     "cats": [
@@ -364,6 +516,18 @@
     "saas": true,
     "website": "https://shantaweb.com"
   },
+  "Bagisto": {
+    "cats": [
+      6
+    ],
+    "cookies": {
+      "bagisto_session": ""
+    },
+    "description": "Bagisto is an open-source Laravel ecommerce framework that provides customizable features for building and managing online stores.",
+    "icon": "Bagisto.svg",
+    "oss": true,
+    "website": "https://bagisto.com"
+  },
   "Bahooosh": {
     "cats": [
       1
@@ -414,6 +578,21 @@
     "icon": "BaiduSearchBox.svg",
     "saas": true,
     "website": "https://www.baidu.com/search/sug/sugcode.html"
+  },
+  "Balance": {
+    "cats": [
+      6
+    ],
+    "description": "Balance is a B2B commerce platform that provides payment and checkout infrastructure designed to streamline transactions between businesses.",
+    "icon": "Balance.svg",
+    "js": {
+      "balanceSDK.checkout": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "\\.getbalance\\.com/"
+    ],
+    "website": "https://www.getbalance.com"
   },
   "BambooHR": {
     "cats": [
@@ -543,6 +722,18 @@
     },
     "website": "https://www.banshee-php.org"
   },
+  "Bant": {
+    "cats": [
+      32
+    ],
+    "description": "Bant is a B2B lead generation platform that automates client prospecting and engagement to streamline business development processes.",
+    "icon": "Bant.svg",
+    "saas": true,
+    "scripts": [
+      "app\\.bant\\.io"
+    ],
+    "website": "https://bant.io"
+  },
   "Barba.js": {
     "cats": [
       59
@@ -635,6 +826,32 @@
     ],
     "website": "https://thebase.com"
   },
+  "Base UI": {
+    "cats": [
+      66
+    ],
+    "description": "Base UI is an unstyled React component library that provides accessible, high-performance building blocks for creating user interfaces, emphasizing accessibility, performance, and developer experience.",
+    "dom": [
+      "div[data-base-ui-focusable]"
+    ],
+    "icon": "BaseUI.svg",
+    "saas": true,
+    "scripts": [
+      "base-ui\\.com"
+    ],
+    "website": "https://base-ui.com/react/overview/quick-start"
+  },
+  "Base44": {
+    "cats": [
+      1
+    ],
+    "description": "Base44 is an AI-powered, no-code platform that lets users build functional web apps from natural language prompts instead of writing code.",
+    "icon": "Base44.png",
+    "meta": {
+      "apple-mobile-web-app-title": "base44"
+    },
+    "website": "https://base44.com/"
+  },
   "BaseKit": {
     "cats": [
       51
@@ -705,6 +922,18 @@
     ],
     "website": "https://basis.net/"
   },
+  "Bask Health": {
+    "cats": [
+      62
+    ],
+    "description": "Bask Health is a telehealth platform that enables the creation of custom digital health solutions for virtual care delivery and patient engagement.",
+    "icon": "BaskHealth.svg",
+    "saas": true,
+    "scriptSrc": [
+      "analytics\\.bask\\.health"
+    ],
+    "website": "https://bask.health"
+  },
   "Batch": {
     "cats": [
       32
@@ -748,6 +977,33 @@
     },
     "oss": true,
     "website": "https://batflat.org"
+  },
+  "Batman.js": {
+    "cats": [
+      12
+    ],
+    "description": "Batman.js is a framework for building rich web applications using CoffeeScript or JavaScript.",
+    "icon": "BatmanJS.svg",
+    "pricing": [
+      "freemium"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "(^|/)(batman\\.js)(\\?|$)"
+    ],
+    "website": "https://batmanjs.org"
+  },
+  "Baya": {
+    "cats": [
+      51
+    ],
+    "description": "Baya is a platform that enables the creation of professional websites for small businesses, offering tools to design, build, and manage an online presence.",
+    "icon": "Baya.svg",
+    "saas": true,
+    "scriptSrc": [
+      "www\\.baya\\.co/"
+    ],
+    "website": "https://baya.co"
   },
   "Bazaarvoice Curation": {
     "cats": [
@@ -844,6 +1100,27 @@
     ],
     "website": "https://beacons.ai"
   },
+  "Beae": {
+    "cats": [
+      51
+    ],
+    "description": "Beae is a Shopify page builder that enables the creation of landing, home, and product pages designed to improve store sales and conversion rates.",
+    "icon": "Beae.svg",
+    "js": {
+      "BEAEBASE": "",
+      "BEAEVIDEO": ""
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "beae\\.base\\.min\\.js"
+    ],
+    "website": "https://beae.com"
+  },
   "Beam AfterSell": {
     "cats": [
       100
@@ -866,6 +1143,21 @@
       "\\.aftersell\\.app/"
     ],
     "website": "https://www.aftersell.com"
+  },
+  "Beam Impact": {
+    "cats": [
+      32
+    ],
+    "description": "Beam Impact is a marketing platform that provides end-to-end solutions designed to support consumer-focused campaigns.",
+    "icon": "BeamImpact.svg",
+    "saas": true,
+    "scriptSrc": [
+      "sdk\\.beamimpact\\.com"
+    ],
+    "scripts": [
+      "sdk\\.beamimpact\\.com"
+    ],
+    "website": "https://www.beamimpact.com"
   },
   "Beam OutSell": {
     "cats": [
@@ -906,6 +1198,21 @@
     "saas": true,
     "website": "https://www.getbeamer.com"
   },
+  "Beamery": {
+    "cats": [
+      101
+    ],
+    "description": "Beamery is an AI platform that helps organizations transform their workforce by optimizing talent acquisition, development, and management through data-driven insights and automation.",
+    "headers": {
+      "Access-Control-Allow-Headers": "^X-BEAMERY"
+    },
+    "icon": "Beamery.svg",
+    "saas": true,
+    "scripts": [
+      "\\.beamery\\.com"
+    ],
+    "website": "https://beamery.com"
+  },
   "Beans": {
     "cats": [
       84
@@ -925,6 +1232,18 @@
     ],
     "website": "https://www.trybeans.com/"
   },
+  "Bear Blog": {
+    "cats": [
+      11
+    ],
+    "description": "BearBlog is a privacy-first blogging platform that uses no trackers, JavaScript, or stylesheets, delivering plain text publishing focused solely on content.",
+    "icon": "BearBlog.svg",
+    "oss": true,
+    "scripts": [
+      "\\.bearblog\\.dev"
+    ],
+    "website": "https://bearblog.dev"
+  },
   "Beaver Builder": {
     "cats": [
       87
@@ -943,6 +1262,24 @@
     ],
     "saas": true,
     "website": "https://www.wpbeaverbuilder.com/"
+  },
+  "BedBooking": {
+    "cats": [
+      93
+    ],
+    "description": "BedBooking is an all-in-one software platform designed to manage short-term and vacation rental operations, including reservations.",
+    "icon": "BedBooking.svg",
+    "js": {
+      "bedbookingAsyncInit": ""
+    },
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "panel\\.bed-booking\\.com/"
+    ],
+    "website": "https://bed-booking.com"
   },
   "Beddy": {
     "cats": [
@@ -1014,6 +1351,21 @@
     ],
     "website": "https://beeketing.com"
   },
+  "Beeshop": {
+    "cats": [
+      6
+    ],
+    "description": "Beeshop is a SaaS platform that enables the creation of B2C and B2B ecommerce sites.",
+    "icon": "Beeshop.svg",
+    "js": {
+      "BsCart.cartData": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "/beeshop/js/BeeShop\\.Ajax\\.js"
+    ],
+    "website": "https://beeshop.pro"
+  },
   "Beeswax": {
     "cats": [
       36
@@ -1053,6 +1405,24 @@
     "saas": true,
     "website": "https://behzi.com"
   },
+  "Belliza": {
+    "cats": [
+      81
+    ],
+    "description": "Belliza is a Shopify theme built for modern brands, offering a performance-focused foundation for creating online storefronts.",
+    "dom": [
+      "script[data-theme-name*='Belliza']"
+    ],
+    "icon": "Belliza.svg",
+    "pricing": [
+      "low",
+      "onetime"
+    ],
+    "requires": [
+      "Shopify"
+    ],
+    "website": "https://themes.templatescoder.com/belliza/shopify/demo/"
+  },
   "Bench": {
     "cats": [
       32
@@ -1067,6 +1437,26 @@
       "tag\\.benchplatform\\.com/"
     ],
     "website": "https://benchmedia.com"
+  },
+  "Benchmark": {
+    "cats": [
+      75
+    ],
+    "description": "Benchmark is an email marketing tool used to create, send, and manage email campaigns, track performance metrics, and support audience communication through automated and scheduled messaging.",
+    "icon": "Benchmark.svg",
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "\\.benchmarkemail\\.com/"
+    ],
+    "scripts": [
+      "\\.benchmarkemail\\.com/"
+    ],
+    "website": "https://www.benchmarkemail.com"
   },
   "Bento": {
     "cats": [
@@ -1146,6 +1536,22 @@
     ],
     "saas": true,
     "website": "https://berqwp.com/"
+  },
+  "BespokeChat": {
+    "cats": [
+      52
+    ],
+    "description": "BespokeChat is a Polish-developed chat solution designed to support real-time online communication.",
+    "icon": "BespokeChat.svg",
+    "pricing": [
+      "high",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.bespokechat\\.com"
+    ],
+    "website": "https://www.bespokechat.com"
   },
   "Bestie": {
     "cats": [
@@ -1291,6 +1697,32 @@
     ],
     "website": "https://betterbot.com"
   },
+  "BetterCMS": {
+    "cats": [
+      1
+    ],
+    "description": "BetterCMS is a headless and hybrid CMS with a visual editor, structured content and site hosting, for websites built with any framework.",
+    "dom": [
+      "[data-bcms-field], [data-bcms-sections], [data-bcms-entry], img[src*='cdn.bettercms.ai'], img[srcset*='cdn.bettercms.ai'], source[srcset*='cdn.bettercms.ai']"
+    ],
+    "headers": {
+      "x-bcms-edge": ""
+    },
+    "icon": "BetterCMS.svg",
+    "meta": {
+      "generator": "^BetterCMS$"
+    },
+    "pricing": [
+      "low",
+      "freemium",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://bettercms.ai",
+    "xhr": [
+      "(?:api|cdn)\\.bettercms\\.ai"
+    ]
+  },
   "BetterDocs": {
     "cats": [
       4
@@ -1424,6 +1856,23 @@
       "msecnd\\.net/api/beYableJSv(\\d+)\\;version:\\1"
     ],
     "website": "https://beyable.com"
+  },
+  "Beyond": {
+    "cats": [
+      5
+    ],
+    "description": "Beyond is a slide-out panels system designed to expand or retract sections within a structure for flexible space management.",
+    "icon": "Beyond.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.getbeyond\\.io"
+    ],
+    "website": "https://www.getbeyond.io"
   },
   "BeyondMenu": {
     "cats": [
@@ -1892,6 +2341,24 @@
     ],
     "website": "https://www.bitespeed.co"
   },
+  "Bitmovin": {
+    "cats": [
+      14
+    ],
+    "description": "Bitmovin is a platform that enables live and on-demand video workflows, supporting video processing, delivery, and playback across different streaming environments.",
+    "icon": "Bitmovin.svg",
+    "js": {
+      "bitmovin.player": ""
+    },
+    "pricing": [
+      "payg"
+    ],
+    "saas": true,
+    "scripts": [
+      "bitmovin\\.com"
+    ],
+    "website": "https://bitmovin.com"
+  },
   "Bitrix24": {
     "cats": [
       53
@@ -1929,6 +2396,18 @@
     ],
     "website": "https://bittads.com"
   },
+  "BizSpring": {
+    "cats": [
+      10
+    ],
+    "description": "BizSpring is a data analytics platform focused on understanding online customer behavior and analyzing marketing data for business insights.",
+    "icon": "BizSpring.svg",
+    "saas": true,
+    "scriptSrc": [
+      "fs\\.bizspring\\.net"
+    ],
+    "website": "https://bizspring.co.kr"
+  },
   "Bizweb": {
     "cats": [
       6
@@ -1958,6 +2437,22 @@
     ],
     "website": "https://www.hearst.com/black-book"
   },
+  "Black Crow": {
+    "cats": [
+      32
+    ],
+    "description": "Blackcrow is a platform that analyzes data to improve conversion funnels using AI-driven insights and automated actions.",
+    "icon": "BlackCrow.svg",
+    "js": {
+      "blackcrow.BUILD_NUMBER": "",
+      "blackcrowpreconnected": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "\\.blackcrow\\.ai"
+    ],
+    "website": "https://www.blackcrow.ai"
+  },
   "Blackbaud CRM": {
     "cats": [
       111
@@ -1981,6 +2476,25 @@
     ],
     "website": "https://www.blackbaud.com"
   },
+  "Blackcart": {
+    "cats": [
+      6
+    ],
+    "description": "Blackcart is a try-before-you-buy platform that enables customers to test products at home before completing a purchase.",
+    "icon": "Blackcart.svg",
+    "js": {
+      "BlackCartShopify": ""
+    },
+    "pricing": [],
+    "requires": [
+      "Shopify"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "\\.blackcart\\.co/"
+    ],
+    "website": "https://blackcart.co"
+  },
   "Blade": {
     "cats": [
       18,
@@ -1994,6 +2508,20 @@
       "Java"
     ],
     "website": "https://lets-blade.com"
+  },
+  "Blankshield": {
+    "cats": [
+      16
+    ],
+    "description": "Blankshield is a security tool that prevents reverse tabnabbing phishing attacks by blocking exploitation of links that open in new browser tabs using _blank targets.",
+    "js": {
+      "blankshield.open": ""
+    },
+    "oss": true,
+    "scriptSrc": [
+      "/js/blankshield/blankshield\\.min\\.js"
+    ],
+    "website": "https://danielstjules.github.io/blankshield"
   },
   "Blazor": {
     "cats": [
@@ -2026,6 +2554,18 @@
     },
     "saas": true,
     "website": "https://www.bleckmann.com"
+  },
+  "Blendee": {
+    "cats": [
+      32
+    ],
+    "description": "Blendee is a marketing automation platform that streamlines campaign management and performance tracking across digital channels.",
+    "icon": "Blendee.svg",
+    "saas": true,
+    "scripts": [
+      "\\.blendee\\.com"
+    ],
+    "website": "https://www.blendee.com"
   },
   "Blendle": {
     "cats": [
@@ -2120,6 +2660,26 @@
     ],
     "website": "https://www.blip.ai"
   },
+  "Blippa": {
+    "cats": [
+      95
+    ],
+    "description": "Blippa is a platform for digital product passports, enabling no-code product lifecycle management and integration with smart services and data.",
+    "headers": {
+      "X-Servedby": "^blippa1$"
+    },
+    "icon": "Blippa.svg",
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "blippa\\.constants"
+    ],
+    "website": "https://blippa.com"
+  },
   "Blitz": {
     "cats": [
       92
@@ -2163,6 +2723,19 @@
     },
     "oss": true,
     "website": "https://blitzjs.com"
+  },
+  "Blockly": {
+    "cats": [
+      20
+    ],
+    "description": "Blockly is a visual programming editor by Google that enables drag-and-drop block-based coding and serves as the underlying engine for many widely used coding education platforms.",
+    "icon": "Blockly.svg",
+    "js": {
+      "Blockly.Block": "",
+      "BlocklyStorage": ""
+    },
+    "saas": true,
+    "website": "https://developers.google.com/blockly"
   },
   "Blocksy": {
     "cats": [
@@ -2219,6 +2792,21 @@
       "/wp-content/plugins/blocksy-companion(?:-pro)?/"
     ],
     "website": "https://creativethemes.com/blocksy/companion/"
+  },
+  "BlogHunch": {
+    "cats": [
+      54
+    ],
+    "description": "BlogHunch is a content optimization platform that uses data-driven insights to help produce search-optimized articles designed to improve rankings and conversion performance with minimal manual effort.",
+    "icon": "BlogHunch.svg",
+    "meta": {
+      "generator": "^BlogHunch$"
+    },
+    "saas": true,
+    "scripts": [
+      "api\\.bloghunch\\.test/"
+    ],
+    "website": "https://bloghunch.com"
   },
   "Blogger": {
     "cats": [
@@ -2409,6 +2997,18 @@
     ],
     "website": "https://web.getblue.io/en/"
   },
+  "Blue Corona": {
+    "cats": [
+      32
+    ],
+    "description": "Blue Corona is a provider of digital strategies and marketing systems designed to support the promotion and management of commercial services.",
+    "icon": "BlueCorona.svg",
+    "saas": true,
+    "scripts": [
+      "reports\\.bluecorona\\.com"
+    ],
+    "website": "https://www.bluecorona.com"
+  },
   "Blue Triangle": {
     "cats": [
       16,
@@ -2556,6 +3156,22 @@
     "saas": true,
     "website": "https://www.bluestonepim.com"
   },
+  "Blutui": {
+    "cats": [
+      51
+    ],
+    "description": "Blutui is a web platform designed for creative agencies to build, manage, and deploy client websites.",
+    "icon": "Blutui.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.blutui\\.com"
+    ],
+    "website": "https://blutui.com"
+  },
   "Bnovo": {
     "cats": [
       53
@@ -2618,6 +3234,40 @@
     ],
     "website": "https://boba.space150.com"
   },
+  "Boberdoo": {
+    "cats": [
+      32
+    ],
+    "description": "Boberdoo is a performance marketing software platform that connects buyers and sellers in real time, enabling scalable lead distribution and transaction management.",
+    "dom": [
+      "link[href*='cdn.boberdoo.com/']"
+    ],
+    "icon": "Boberdoo.svg",
+    "pricing": [
+      "high",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://www.boberdoo.com"
+  },
+  "Bobgo": {
+    "cats": [
+      107
+    ],
+    "description": "Bobgo is a smart shipping and order management solution designed to streamline logistics and simplify order fulfillment for businesses.",
+    "icon": "Bobgo.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "api\\.bobgo\\.co\\.za"
+    ],
+    "website": "https://www.bobgo.co.za"
+  },
   "Bobonus": {
     "cats": [
       93,
@@ -2649,6 +3299,46 @@
     ],
     "website": "https://bodygram.com"
   },
+  "Boei": {
+    "cats": [
+      32
+    ],
+    "description": "Boei is a platform that uses AI to capture leads and engage website visitors.",
+    "icon": "Boei.svg",
+    "js": {
+      "Boei": "",
+      "BoeiWidget": ""
+    },
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.boei\\.help"
+    ],
+    "website": "https://boei.help"
+  },
+  "Bogos": {
+    "cats": [
+      100
+    ],
+    "description": "Bogos is a Shopify app for free gift promotions, enabling sales growth through offers such as Buy X Get Y and other customizable promotional campaigns.",
+    "icon": "Bogos.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "requires": [
+      "Shopify"
+    ],
+    "saas": true,
+    "scripts": [
+      "collect\\.bogos\\.io"
+    ],
+    "website": "https://bogos.io"
+  },
   "BoidCMS": {
     "cats": [
       1
@@ -2663,6 +3353,18 @@
     ],
     "oss": true,
     "website": "https://boidcms.github.io"
+  },
+  "BokaBord": {
+    "cats": [
+      93
+    ],
+    "description": "BokaBord is a platform that enables users to discover restaurants and book tables across Sweden.",
+    "icon": "BokaBord.svg",
+    "saas": true,
+    "scriptSrc": [
+      "www\\.bokabord\\.se"
+    ],
+    "website": "https://www.bokabord.se"
   },
   "Bokeh": {
     "cats": [
@@ -2828,6 +3530,25 @@
       "motivate\\.boldapps\\.net/"
     ],
     "website": "https://boldcommerce.com/motivator"
+  },
+  "Bold Options": {
+    "cats": [
+      6
+    ],
+    "description": "Bold Options is a system that provides unlimited product options for selection and management.",
+    "icon": "BoldOptions.svg",
+    "js": {
+      "BOLD.options": "",
+      "BOLD.options.app_script_version": "([\\d\\.]+)\\;version:\\1"
+    },
+    "requires": [
+      "Shopify"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "option\\.boldapps\\.net"
+    ],
+    "website": "https://boldcommerce.com/shopify"
   },
   "Bold Page Builder": {
     "cats": [
@@ -3001,6 +3722,33 @@
       "connect\\.bolt\\.com"
     ]
   },
+  "Bomb Bomb": {
+    "cats": [
+      53
+    ],
+    "description": "BombBomb is a CRM platform that integrates lead capture and video messaging to manage customer relationships and enhance engagement throughout the sales process.",
+    "icon": "BombBomb.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "\\.bombbomb\\.com"
+    ],
+    "website": "https://bombbomb.com"
+  },
+  "Bombora": {
+    "cats": [
+      97
+    ],
+    "icon": "Bombora.png",
+    "scripts": [
+      "ml314\\.com"
+    ],
+    "website": "https://bombora.com"
+  },
   "Bonfire": {
     "cats": [
       18
@@ -3052,6 +3800,16 @@
     ],
     "website": "https://bontii.dk"
   },
+  "Book Like A Boss": {
+    "cats": [
+      72
+    ],
+    "dom": [
+      "a[href*='bookme.name']"
+    ],
+    "icon": "Book Like A Boss.png",
+    "website": "https://www.booklikeaboss.com/"
+  },
   "Book N Pay": {
     "cats": [
       104
@@ -3063,6 +3821,26 @@
       "\\.booknpay\\.net/"
     ],
     "website": "https://booknpay.net"
+  },
+  "BookBanket": {
+    "cats": [
+      72
+    ],
+    "description": "BookBanket is a banquet management service designed to coordinate event planning and organize venue arrangements.",
+    "icon": "BookBanket.svg",
+    "js": {
+      "bbanketMetrikaIdInc": "",
+      "bbanketWidget.addStyle": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "api\\.bbanket\\.com/"
+    ],
+    "website": "https://bookbanket.ru"
   },
   "BookDinners": {
     "cats": [
@@ -3177,6 +3955,26 @@
     ],
     "website": "https://www.bookatable.co.uk"
   },
+  "Bookboost": {
+    "cats": [
+      53
+    ],
+    "description": "Bookboost is a CRM designed to manage hotel guest interactions and improve guest retention.",
+    "icon": "Bookboost.svg",
+    "js": {
+      "BookboostWebMessengerObject": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "web-messenger\\.bookboost\\.io"
+    ],
+    "website": "https://www.bookboost.io"
+  },
   "Booked": {
     "cats": [
       72
@@ -3192,6 +3990,19 @@
     ],
     "saas": true,
     "website": "https://www.bookedscheduler.com/"
+  },
+  "Bookedin": {
+    "cats": [
+      72
+    ],
+    "dom": [
+      "a[href*='bookedin.com']"
+    ],
+    "icon": "Bookedin.png",
+    "scriptSrc": [
+      "scheduler\\.bookedin\\.com"
+    ],
+    "website": "https://bookedin.com/"
   },
   "Bookeo": {
     "cats": [
@@ -3213,6 +4024,18 @@
     "saas": true,
     "website": "https://www.bookeo.com"
   },
+  "Booker": {
+    "cats": [
+      72
+    ],
+    "description": "Booker is a spa and salon management platform that supports scheduling, client management, staff coordination, and payment processing.",
+    "icon": "Booker.svg",
+    "saas": true,
+    "scripts": [
+      "api\\.booker\\.com"
+    ],
+    "website": "https://www.mindbodyonline.com/business/booker"
+  },
   "Bookero": {
     "cats": [
       72
@@ -3233,6 +4056,38 @@
       "\\.bookero\\.(?:org|pl)"
     ],
     "website": "https://www.bookero.org"
+  },
+  "Booking Experts": {
+    "cats": [
+      93
+    ],
+    "description": "Booking Experts is an all-in-one reservation management system that integrates booking, availability, and pricing into a single platform.",
+    "icon": "BookingExperts.svg",
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "cdn-cms\\.bookingexperts\\.com"
+    ],
+    "website": "https://www.bookingexperts.com"
+  },
+  "Booking Factory": {
+    "cats": [
+      93
+    ],
+    "description": "Booking Factory is an all-in-one hotel management system that facilitates management of hotel operations.",
+    "icon": "BookingFactory.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "app\\.thebookingbutton\\.com"
+    ],
+    "website": "https://bookingfactory.io"
   },
   "Booking.com": {
     "cats": [
@@ -3261,6 +4116,37 @@
       "q\\.bstatic\\.com/"
     ],
     "website": "https://www.booking.com/affiliate-program/v2/selfmanaged.html"
+  },
+  "BookingKoala": {
+    "cats": [
+      1
+    ],
+    "description": "BookingKoala is a specialized SaaS for service businesses to automate scheduling, quotes, and billing. It features customizable booking forms and provider management tools, ideal for home services like cleaning or landscaping.",
+    "icon": "BookingKoala.svg",
+    "pricing": [
+      "mid",
+      "recurring",
+      "onetime"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.bookingkoala\\.com"
+    ],
+    "website": "https://www.bookingkoala.com"
+  },
+  "BookingPress": {
+    "cats": [
+      72,
+      87
+    ],
+    "dom": [
+      "[class='bpa-frontend-main-container']"
+    ],
+    "icon": "BookingPress.png",
+    "requires": [
+      "WordPress"
+    ],
+    "website": "https://www.bookingpressplugin.com"
   },
   "Bookingkit": {
     "cats": [
@@ -3295,6 +4181,26 @@
     ],
     "website": "https://www.bookitit.com"
   },
+  "Booklux": {
+    "cats": [
+      72
+    ],
+    "description": "Booklux is an online booking system that enables users to schedule, manage, and organize reservations through a centralized digital platform.",
+    "icon": "Booklux.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.booklux\\.com"
+    ],
+    "scripts": [
+      "app\\.booklux\\.com"
+    ],
+    "website": "https://www.booklux.com"
+  },
   "Bookly": {
     "cats": [
       72,
@@ -3318,6 +4224,30 @@
       "/wp-content/plugins/bookly-responsive-appointment-booking-tool/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
     ],
     "website": "https://www.booking-wp-plugin.com"
+  },
+  "Booknetic": {
+    "cats": [
+      72
+    ],
+    "dom": [
+      "a[href*='booknetic.com']"
+    ],
+    "html": [
+      "<iframe [^>]*src=[\"\\']https://[^/]+\\.booknetic\\.com/[^\"\\']*"
+    ],
+    "icon": "Booknetic.png",
+    "website": "https://booknetic.com/"
+  },
+  "Booksteam": {
+    "cats": [
+      72
+    ],
+    "html": [
+      "<script[^>]*src=['\"]//booksteam\\.com/booknowscript\\.ashx[^'\"]*['\"][^>]*></script>",
+      "<a[^>]*href=['\"]http://booksteam\\.com/[^'\"]*['\"][^>]*>.*?</a>"
+    ],
+    "icon": "Booksteam.png",
+    "website": "https://booksteam.com/"
   },
   "Bookster": {
     "cats": [
@@ -3838,6 +4768,25 @@
     "saas": true,
     "website": "https://botsonic.com"
   },
+  "Botsplash": {
+    "cats": [
+      52
+    ],
+    "description": "Botsplash is a communication platform that manages conversations across SMS, web chat, email, voice, and AI in real time from a single interface.",
+    "icon": "Botsplash.svg",
+    "js": {
+      "$botsplash": "",
+      "BOTSPLASH_APP_ID": ""
+    },
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "chatcdn\\.botsplash\\.com/"
+    ],
+    "website": "https://www.botsplash.com"
+  },
   "Bottle": {
     "cats": [
       93
@@ -3858,6 +4807,22 @@
     ],
     "saas": true,
     "website": "https://bottle.com"
+  },
+  "Bottle360": {
+    "cats": [
+      6
+    ],
+    "description": "Bottle360 is a winery ecommerce platform that provides branded storefronts and order management for direct-to-consumer wine sales.",
+    "icon": "Bottle360.svg",
+    "meta": {
+      "platform": "B360\\shttps?://www.bottlethreesixty.com"
+    },
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://bottlethreesixty.com"
   },
   "Boulevard": {
     "cats": [
@@ -3972,6 +4937,41 @@
     "saas": true,
     "website": "https://www.bowtie.ai"
   },
+  "Box": {
+    "cats": [
+      95
+    ],
+    "description": "Box is a cloud content management and file sharing platform.",
+    "dns": {
+      "TXT": [
+        "box-domain-verification="
+      ]
+    },
+    "icon": "Box.png",
+    "saas": true,
+    "website": "https://www.box.com"
+  },
+  "Boxmode": {
+    "cats": [
+      51
+    ],
+    "description": "Boxmode is a drag-and-drop website builder designed for creating websites across various niches.",
+    "icon": "Boxmode.svg",
+    "js": {
+      "BOXMODE_PROJECT_ID": "",
+      "_BoxmodeConfig": ""
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "storage\\.boxmode\\.com"
+    ],
+    "website": "https://www.boxmode.com"
+  },
   "Boxtal": {
     "cats": [
       99
@@ -3999,6 +4999,18 @@
       "\\bBpost\\b"
     ],
     "website": "https://www.bpost.be"
+  },
+  "Brafton": {
+    "cats": [
+      32
+    ],
+    "description": "Brafton is a creative content marketing platform that provides services for content strategy, creation, and distribution to help organizations engage audiences and support digital marketing efforts.",
+    "icon": "Brafton.svg",
+    "saas": true,
+    "scriptSrc": [
+      "\\.brafton\\.com"
+    ],
+    "website": "https://www.brafton.com"
   },
   "BrainSINS": {
     "cats": [
@@ -4334,6 +5346,32 @@
     "saas": true,
     "website": "https://bricksite.io"
   },
+  "BridTV": {
+    "cats": [
+      14
+    ],
+    "icon": "BridTV.png",
+    "js": {
+      "BridChromePlugin": "",
+      "bridCanRunAds": ""
+    },
+    "scripts": [
+      "[/.]brid\\.tv"
+    ],
+    "website": "https://www.brid.tv"
+  },
+  "BridgerPay": {
+    "cats": [
+      41
+    ],
+    "description": "BridgerPay is a payment operations platform designed to scale with businesses of any size.",
+    "headers": {
+      "Content-Security-Policy": "\\.bridgerpay\\.com"
+    },
+    "icon": "BridgerPay.svg",
+    "saas": true,
+    "website": "https://bridgerpay.com"
+  },
   "Bridgetown": {
     "cats": [
       57
@@ -4477,6 +5515,33 @@
     ],
     "website": "https://brimble.io"
   },
+  "Bringie": {
+    "cats": [
+      74
+    ],
+    "description": "Bringie is a conversion optimization platform that analyzes user behavior and performance metrics to enhance website effectiveness and increase engagement outcomes.",
+    "icon": "Bringie.svg",
+    "saas": true,
+    "scriptSrc": [
+      "app\\.bringie\\.com"
+    ],
+    "website": "https://www.bringie.com"
+  },
+  "Brink Commerce": {
+    "cats": [
+      6
+    ],
+    "description": "Brink Commerce is a headless commerce API platform enabling businesses to manage and deliver ecommerce functionality through decoupled APIs.",
+    "icon": "BrinkCommerce.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "\\.brinkcommerce\\.com"
+    ],
+    "website": "https://www.brinkcommerce.com"
+  },
   "Briqpay": {
     "cats": [
       41
@@ -4491,6 +5556,24 @@
       "api\\.briqpay\\.com"
     ],
     "website": "https://briqpay.com"
+  },
+  "Brivity": {
+    "cats": [
+      53
+    ],
+    "description": "Brivity is a real estate CRM and software platform that helps agents manage contacts, automate workflows, track transactions, and support business development and deal management.",
+    "icon": "Brivity.svg",
+    "js": {
+      "getBrivityHomeMiddlewareBaseUrl": ""
+    },
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "cdn1\\.brivityidx\\.com"
+    ],
+    "website": "https://www.brivity.com"
   },
   "Brizy": {
     "cats": [
@@ -4509,6 +5592,41 @@
     ],
     "saas": true,
     "website": "https://www.brizy.io"
+  },
+  "Brizy Cloud": {
+    "cats": [
+      1,
+      51
+    ],
+    "description": "Brizy Cloud is a platform for creating and managing websites using an intuitive drag-and-drop editor, allowing users to design and publish sites without any coding knowledge. ",
+    "html": [
+      "<div[^>]+class=[\"']brz-root__container"
+    ],
+    "icon": "Brizy.svg",
+    "scriptSrc": [
+      "b-cloud\\.b-cdn\\.net/builds/(?:free|pro)/\\d+-cloud"
+    ],
+    "website": "https://brizy.io"
+  },
+  "Brizy WordPress": {
+    "cats": [
+      51,
+      87
+    ],
+    "description": "Brizy WordPress is a plugin that enables users to build and design WordPress websites with an easy-to-use drag-and-drop editor and a wide range of customizable templates.",
+    "dom": {
+      "link[href*='/wp-content/plugins/brizy/']": {
+        "exists": ""
+      }
+    },
+    "html": [
+      "<div[^>]+class=[\"']brz-root__container"
+    ],
+    "icon": "Brizy.svg",
+    "requires": [
+      "WordPress"
+    ],
+    "website": "https://brizy.io"
   },
   "Broadstreet": {
     "cats": [
@@ -4582,6 +5700,22 @@
     ],
     "website": "https://www.browniesuite.com"
   },
+  "Browsee": {
+    "cats": [
+      10
+    ],
+    "description": "Browsee is a user behavior analytics tool that helps track and understand visitor interactions on a website.",
+    "icon": "Browsee.svg",
+    "js": {
+      "_browsee.apiKey": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://browsee.io"
+  },
   "Browser-Update.org": {
     "cats": [
       5,
@@ -4649,6 +5783,25 @@
     "saas": true,
     "website": "https://www.bsale.cl"
   },
+  "Bsport": {
+    "cats": [
+      72
+    ],
+    "description": "Bsport is a fitness/boutique studio management software for scheduling, memberships, and client management.",
+    "icon": "Bsport.svg",
+    "js": {
+      "BsportWidget.el_list_id": "",
+      "runtimeBsport": ""
+    },
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.bsport\\.io"
+    ],
+    "website": "https://pro.bsport.io"
+  },
   "Bubble": {
     "cats": [
       51,
@@ -4706,6 +5859,20 @@
       "/wp-content/plugins/buddypress/.+\\.js(?:\\?ver=(\\d+(?:\\.\\d+)+))?\\;version:\\1"
     ],
     "website": "https://buddypress.org"
+  },
+  "Buffer button and social widgets": {
+    "cats": [
+      5
+    ],
+    "dom": [
+      "a.buffer-add-button"
+    ],
+    "icon": "Buffer button and social widgets.png",
+    "scriptSrc": [
+      "static\\.buffer(?:app)?\\.com/js/button",
+      "d389zggrogs7qo\\.cloudfront\\.net/js/button"
+    ],
+    "website": "https://buffer.com"
   },
   "BugHerd": {
     "cats": [
@@ -4949,6 +6116,20 @@
     ],
     "saas": true,
     "website": "http://getbunting.com"
+  },
+  "Burst": {
+    "cats": [
+      10
+    ],
+    "description": "Burst Statistics keeps all data on your server, making it fully compliant with privacy laws. Our dashboards offer clear and concise insights, allowing you to make informed decisions without feeling overwhelmed by abundant data. Choose Burst Statistics for seamless and reliable analytics trusted by over 100,000 users.",
+    "icon": "Burst.svg",
+    "js": {
+      "burst.url": ""
+    },
+    "scriptSrc": [
+      "assets/js/build/burst"
+    ],
+    "website": "https://burst-statistics.com"
   },
   "Busify": {
     "cats": [
@@ -5271,6 +6452,21 @@
     },
     "website": "https://addyosmani.github.io/basket.js/"
   },
+  "bbPress": {
+    "cats": [
+      2
+    ],
+    "description": "bbPress is a forum software built to integrate seamlessly with WordPress, allowing discussion forums to run directly within a WordPress blog.",
+    "icon": "bbPress.svg",
+    "js": {
+      "gdbbPressAttachmentsInit": ""
+    },
+    "requires": [
+      "WordPress"
+    ],
+    "saas": true,
+    "website": "https://bbpress.org"
+  },
   "bdok": {
     "cats": [
       6
@@ -5290,6 +6486,111 @@
     ],
     "website": "https://bdok.ir"
   },
+  "belboon": {
+    "cats": [
+      71
+    ],
+    "description": "belboon is a German affiliate marketing network that tracks conversions and traffic through its belboon container tags.",
+    "icon": "belboon.png",
+    "js": {
+      "belboonTag": ""
+    },
+    "scriptSrc": [
+      "containertags\\.belboon\\.(?:com|de)/"
+    ],
+    "website": "https://www.belboon.com",
+    "xhr": [
+      "containertags\\.belboon\\."
+    ]
+  },
+  "bet365": {
+    "cats": [
+      19
+    ],
+    "html": [
+      "<a [^>]*href=['\"]http[s]?://www\\.bet365"
+    ],
+    "icon": "bet365.png",
+    "website": "https://www.bet365affiliates.com"
+  },
+  "biskoui": {
+    "cats": [
+      67
+    ],
+    "description": "biskoui is a Swiss platform designed to manage digital consent across services and technologies beyond traditional cookie-based methods.",
+    "icon": "biskoui.svg",
+    "js": {
+      "biskouiScriptLoaded": "",
+      "biskouiSettings": ""
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.biskoui\\.com"
+    ],
+    "website": "https://biskoui.ch"
+  },
+  "bluebarry": {
+    "cats": [
+      76
+    ],
+    "description": "bluebarry is a tool that helps increase customer retention by guiding shoppers to relevant products.",
+    "icon": "bluebarry.svg",
+    "js": {
+      "barry.baseUrl": ""
+    },
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "bluebarrycdn\\.blob\\.core"
+    ],
+    "website": "https://bluebarry.ai"
+  },
+  "boomtime": {
+    "cats": [
+      32
+    ],
+    "description": "boomtime is a full-service digital marketing platform.",
+    "dom": [
+      "form[action*='.boomtime.com']"
+    ],
+    "icon": "boomtime.svg",
+    "saas": true,
+    "scriptSrc": [
+      "\\.boomtime\\.com"
+    ],
+    "website": "https://www.boomtime.com"
+  },
+  "botBrains": {
+    "cats": [
+      52
+    ],
+    "description": "botBrains is an AI-powered platform offering customer support chatbots that handle inquiries and improve response times.",
+    "icon": "botBrains.svg",
+    "js": {
+      "$botbrains": "",
+      "botbrainsCleanup": ""
+    },
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "chat\\.botbrains\\.io"
+    ],
+    "website": "https://www.botbrains.io"
+  },
   "bowser": {
     "cats": [
       59
@@ -5300,6 +6601,18 @@
       "(?:((?:\\d+\\.)+\\d+)\\/)?bowser(?:\\.min)?(?:[-\\.][\\d\\w]{0,64})?\\.js\\;version:\\1"
     ],
     "website": "https://opencollective.com/bowser"
+  },
+  "bun": {
+    "cats": [
+      27
+    ],
+    "description": "Bun is a fast JavaScript runtime compatible with Node.js and Deno.",
+    "headers": {
+      "X-Powered-By": "Bun"
+    },
+    "icon": "bun.svg",
+    "oss": true,
+    "website": "https://bun.sh"
   },
   "bxSlider": {
     "cats": [

@@ -37,6 +37,9 @@
   "bin": {
     "wappalyzer": "./cli.js"
   },
+  "scripts": {
+    "sync:technologies": "node scripts/sync-technologies.js"
+  },
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",

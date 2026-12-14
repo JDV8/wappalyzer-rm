@@ -154,3 +154,22 @@ Listen to events with `site.on(eventName, callback)`. Use the `page` parameter t
 | `response` | `page`, `request`                                                                           | Emitted upon receiving a server response |
 | `goto`     | `page`, `url`, `html`, `cookies`, `scriptsSrc`, `scripts`, `meta`, `js`, `language` `links` | Emitted after a page has been analysed   |
 | `analyze`  | `urls`, `technologies`, `meta`                                                              | Emitted when the site has been analysed  |
+
+## Updating the technology catalog
+
+New technology signatures come from [WebAppAnalyzer](https://github.com/enthec/webappanalyzer).
+The sync adds names missing from the local catalog and any new categories they
+reference. Existing signatures and categories are preserved.
+
+The **Sync technologies** GitHub Actions workflow runs Mondays at 08:23 UTC
+and can also be started manually from the Actions tab. It opens or updates a
+pull request when there are additions. In **Settings → Actions → General**,
+enable **Allow GitHub Actions to create and approve pull requests** so the
+workflow can open the PR.
+
+To run the same import locally:
+
+```shell
+git clone --depth 1 https://github.com/enthec/webappanalyzer.git /tmp/webappanalyzer
+npm run sync:technologies -- /tmp/webappanalyzer
+```

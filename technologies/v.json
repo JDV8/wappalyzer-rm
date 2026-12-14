@@ -121,6 +121,20 @@
     "oss": true,
     "website": "https://vkcom.github.io/VKUI"
   },
+  "VMware CloudHealth": {
+    "cats": [
+      19
+    ],
+    "description": "CloudHealth by VMware is a multi-cloud cost management and governance platform.",
+    "dns": {
+      "TXT": [
+        "^cloudhealth="
+      ]
+    },
+    "icon": "VMware.png",
+    "saas": true,
+    "website": "https://www.vmware.com"
+  },
   "VNN Sports": {
     "cats": [
       32
@@ -279,6 +293,35 @@
     ],
     "website": "https://www.vacationlabs.com"
   },
+  "Vagaro": {
+    "cats": [
+      72
+    ],
+    "description": "Vagaro is a software platform that enables businesses to manage and book appointments online through a centralized scheduling system.",
+    "icon": "Vagaro.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "www\\.schedulicity\\.com"
+    ],
+    "website": "https://www.vagaro.com/pro/schedulicity"
+  },
+  "Valorsic Studio": {
+    "cats": [
+      59
+    ],
+    "dom": {
+      "[data-valorsic-studio]": {
+        "exists": ""
+      }
+    },
+    "icon": "Valorsic Studio.png",
+    "website": "https://valorsic.studio"
+  },
   "Valuad": {
     "cats": [
       36
@@ -313,6 +356,27 @@
       "\\.valuecommerce\\.com"
     ],
     "website": "https://www.valuecommerce.co.jp"
+  },
+  "VanChat AI Agent": {
+    "cats": [
+      52
+    ],
+    "description": "VanChat is an AI shopping chatbot for Shopify; stores embed its widget from vanchat.app and expose vanchat_* globals.",
+    "dom": [
+      "#vanchat-root"
+    ],
+    "icon": "VanChat AI Agent.png",
+    "js": {
+      "vanchat_app_config": "",
+      "vanchat_api_url": ""
+    },
+    "scriptSrc": [
+      "vanchat"
+    ],
+    "website": "https://vanchat.io",
+    "xhr": [
+      "\\.vanchat\\.app"
+    ]
   },
   "Vanco Payment Solutions": {
     "cats": [
@@ -586,6 +650,18 @@
     ],
     "website": "https://www.vello.fi"
   },
+  "Veloce": {
+    "cats": [
+      53
+    ],
+    "description": "Veloce is a provider of CRM, marketing, and website services designed for healthcare practices to improve patient engagement and operational efficiency.",
+    "icon": "Veloce.svg",
+    "saas": true,
+    "scripts": [
+      "VeloceSolutions\\.net"
+    ],
+    "website": "https://www.velocesolutions.net"
+  },
   "Velocify": {
     "cats": [
       53
@@ -677,6 +753,26 @@
     ],
     "icon": "Venmo.svg",
     "website": "https://venmo.com"
+  },
+  "Venngage": {
+    "cats": [
+      51
+    ],
+    "description": "Venngage is a platform that enables the creation of infographics using AI-powered tools to streamline design and visualization.",
+    "icon": "Venngage.svg",
+    "js": {
+      "__venngage_embed_script_loaded": ""
+    },
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "infograph\\.venngage\\.com"
+    ],
+    "website": "https://venngage.com"
   },
   "VentasxMayor": {
     "cats": [
@@ -813,6 +909,45 @@
     ],
     "website": "https://vepaar.com"
   },
+  "Vera": {
+    "cats": [
+      67
+    ],
+    "description": "Vera (formerly Privasee) is a self-compliance tool designed to simplify GDPR for SMEs, enabling them to understand their data and mitigate risks effectively.",
+    "icon": "Vera.svg",
+    "js": {
+      "privasee": ""
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "\\.privasee\\.io/",
+      "\\.getvera\\.ai/"
+    ],
+    "website": "https://www.getvera.ai"
+  },
+  "VeraCore": {
+    "cats": [
+      107
+    ],
+    "description": "VeraCore is an order fulfillment software platform that supports inventory management, warehousing, order processing, and shipping operations.",
+    "icon": "VeraCore.svg",
+    "js": {
+      "VeraCore.API": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "www\\.veracore\\.com"
+    ],
+    "scripts": [
+      "\\.veracore\\.com"
+    ],
+    "website": "https://www.advantive.com/products/veracore"
+  },
   "VeraSafe": {
     "cats": [
       67
@@ -867,6 +1002,51 @@
     ],
     "website": "https://vercel.com/analytics"
   },
+  "Vercel Speed Insights": {
+    "cats": [
+      10
+    ],
+    "description": "Vercel Speed Insights provides you with a detailed view of your website's performance metrics, based on Core Web Vitals.",
+    "dom": {
+      "script[data-sdkn='@vercel/speed-insights/next']": {
+        "attributes": {
+          "data-sdkv": "^(.+)$\\;version:\\1"
+        }
+      }
+    },
+    "icon": "vercel.svg",
+    "js": {
+      "si": ""
+    },
+    "scriptSrc": [
+      "/_vercel/speed-insights/script\\.js"
+    ],
+    "website": "https://vercel.com/docs/speed-insights"
+  },
+  "Verfacto": {
+    "cats": [
+      32
+    ],
+    "description": "Verfacto is a marketing analytics tool for eCommerce that identifies factors influencing customer behavior and reveals what converts visitors into customers.",
+    "icon": "Verfacto.svg",
+    "js": {
+      "VerfactoEntryPoint": "",
+      "VerfactoTracker": ""
+    },
+    "pricing": [
+      "freemium",
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "analytics\\.verfacto\\.com"
+    ],
+    "scripts": [
+      "analytics\\.verfacto\\.com"
+    ],
+    "website": "https://www.verfacto.com"
+  },
   "VergeCloud": {
     "cats": [
       31
@@ -898,6 +1078,34 @@
       "us-content\\.vergic\\.com/"
     ],
     "website": "https://www.vergic.com"
+  },
+  "Verificado": {
+    "cats": [
+      90,
+      5
+    ],
+    "description": "Verificado is a SaaS platform for collecting, moderating and publishing verified product and seller reviews on ecommerce sites.",
+    "dom": [
+      "#verificadoAIwidget",
+      ".verificadoai-plp-rating",
+      "html[data-verificado]"
+    ],
+    "icon": "Verificado.svg",
+    "js": {
+      "VerificadoAI.version": "^(.+)$\\;version:\\1",
+      "verificadoAIKeyId": "",
+      "verificadoAIUriBaseCdn": ""
+    },
+    "pricing": [
+      "poa",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "app\\.verificado\\.ai/js/widget/onsite-feedback-widget\\.js",
+      "cdn-mz-gj-vai\\.verificado\\.ai/(?:js/)?widget/"
+    ],
+    "website": "https://verificado.ai"
   },
   "Verifone 2Checkout": {
     "cats": [
@@ -1083,6 +1291,80 @@
     "saas": true,
     "website": "https://www.verseone.com"
   },
+  "VertaFlow": {
+    "cats": [
+      5,
+      6,
+      32,
+      53,
+      108
+    ],
+    "description": "VertaFlow is a vertical CRM and commerce platform for small businesses, with client portals, payments, storefront widgets, online ordering, messaging, and industry-specific workflows.",
+    "dom": [
+      "script[src*=\"api.vertaflow.io/v1/pixel.js\"][data-site]"
+    ],
+    "html": [
+      "<script[^>]+src=[\"']https://api\\.vertaflow\\.io/v1/pixel\\.js[\"'][^>]*data-site=",
+      "window\\.__TENANT_CONFIG__=",
+      "Powered by VertaFlow"
+    ],
+    "icon": "VertaFlow.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "api\\.vertaflow\\.io/v1/pixel\\.js"
+    ],
+    "website": "https://vertaflow.io"
+  },
+  "VertaFlow Analytics": {
+    "cats": [
+      10
+    ],
+    "description": "VertaFlow Analytics is a lightweight, cookie-free, first-party analytics pixel that tracks pageviews, clicks, scroll depth, and UTM campaigns, sending events to VertaFlow CRM.",
+    "icon": "VertaFlow.svg",
+    "scriptSrc": [
+      "vertaflow\\.io/v1/pixel\\.js"
+    ],
+    "website": "https://vertaflow.io"
+  },
+  "VertaFlow Booking": {
+    "cats": [
+      72
+    ],
+    "description": "VertaFlow Booking is an embeddable appointment-scheduling widget that syncs bookings to VertaFlow CRM.",
+    "icon": "VertaFlow.svg",
+    "scriptSrc": [
+      "vertaflow\\.io/v1/book\\.js"
+    ],
+    "website": "https://vertaflow.io"
+  },
+  "VertaFlow Chat": {
+    "cats": [
+      52
+    ],
+    "description": "VertaFlow Chat is a lightweight embeddable chat widget that routes messages to VertaFlow CRM tickets.",
+    "icon": "VertaFlow.svg",
+    "scriptSrc": [
+      "vertaflow\\.io/v1/chat\\.js"
+    ],
+    "website": "https://vertaflow.io"
+  },
+  "VertaFlow Forms": {
+    "cats": [
+      110
+    ],
+    "description": "VertaFlow Forms is an embeddable lead-capture form widget that routes submissions to VertaFlow CRM.",
+    "icon": "VertaFlow.svg",
+    "scriptSrc": [
+      "vertaflow\\.io/v1/form\\.js"
+    ],
+    "website": "https://vertaflow.io"
+  },
   "Vertex": {
     "cats": [
       80
@@ -1115,6 +1397,24 @@
       "payg"
     ],
     "website": "https://www.verticalscope.com"
+  },
+  "Vertster": {
+    "cats": [
+      74
+    ],
+    "description": "Vertster is a multivariate testing platform that enables users to compare multiple webpage or app variations simultaneously to identify which combination of elements performs best based on user behavior and data analysis.",
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.vertster\\.com"
+    ],
+    "scripts": [
+      "cdn\\.vertster\\.com"
+    ],
+    "website": "https://vertster.com"
   },
   "Very Good Security": {
     "cats": [
@@ -1174,6 +1474,18 @@
       "\\.vev\\.design/"
     ],
     "website": "https://www.vev.design"
+  },
+  "Vex": {
+    "cats": [
+      59
+    ],
+    "description": "Vex is a lightweight library for creating functional dialogs using vanilla JavaScript without external dependencies.",
+    "icon": "HubSpot.svg",
+    "js": {
+      "vex.close": ""
+    },
+    "oss": true,
+    "website": "https://github.hubspot.com/vex"
   },
   "Vextras": {
     "cats": [
@@ -1367,6 +1679,17 @@
     "saas": true,
     "website": "https://www.videopal.io/go/"
   },
+  "Videobot": {
+    "cats": [
+      52
+    ],
+    "icon": "Videobot.png",
+    "scripts": [
+      "video-bot-iframe\\.vercel\\.app/video-bot\\.js",
+      "videobot\\.com/embed/videobot\\.mjs"
+    ],
+    "website": "https://www.videobot.com"
+  },
   "Videoly": {
     "cats": [
       14
@@ -1435,6 +1758,21 @@
     ],
     "website": "https://www.vidora.com"
   },
+  "Vidscrip": {
+    "cats": [
+      14
+    ],
+    "description": "Vidscrip is a digital platform that enables physicians to communicate with patients through personalized video content, enhancing patient engagement and improving care coordination.",
+    "icon": "Vidscrip.svg",
+    "js": {
+      "addVidscripWidget": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "\\.vidscrip\\.com"
+    ],
+    "website": "https://studio.vidscrip.com"
+  },
   "Vigbo": {
     "cats": [
       1
@@ -1488,6 +1826,26 @@
     "icon": "Vignette.png",
     "website": "https://www.vignette.com"
   },
+  "VikaOn": {
+    "cats": [
+      6
+    ],
+    "description": "VikaOn is a Turkish ecommerce platform that enables businesses and consumers to buy and sell products online through a centralized digital marketplace.",
+    "headers": {
+      "X-Vikaon-Version": "(.+)\\;version:\\1"
+    },
+    "icon": "VikaOn.svg",
+    "js": {
+      "_vikaLoaded": "",
+      "_vikaLoadedRender": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://vikaon.com"
+  },
   "Vike": {
     "cats": [
       12
@@ -1506,6 +1864,23 @@
     },
     "oss": true,
     "website": "https://vike.dev"
+  },
+  "Vikreta": {
+    "cats": [
+      6
+    ],
+    "description": "Vikreta is a web storefront and POS platform built with React, Next.js, and Tailwind CSS, deployed on Vercel and designed for dynamic product and order management.",
+    "headers": {
+      "x-powered-by": "^Vikreta$"
+    },
+    "icon": "Vikreta.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": false,
+    "website": "https://www.vikreta.app"
   },
   "Viloud": {
     "cats": [
@@ -1682,6 +2057,22 @@
     ],
     "website": "https://virgool.io"
   },
+  "VirtFusion": {
+    "cats": [
+      9
+    ],
+    "cookies": {
+      "virtfusion_session": ""
+    },
+    "description": "VirtFusion is a modern virtualization management platform designed for hosting providers to manage virtual machines, users, billing integrations, and infrastructure operations through a centralized interface.",
+    "icon": "VirtFusion.svg",
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://virtfusion.com"
+  },
   "Virtooal": {
     "cats": [
       105
@@ -1820,6 +2211,21 @@
     ],
     "website": "https://www.virtusize.com"
   },
+  "VisBook": {
+    "cats": [
+      93
+    ],
+    "description": "VisBook is a property management system used by hotels and accommodation providers to manage reservations, daily operations, and guest-related activities in a centralized platform.",
+    "icon": "VisBook.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "reservations\\.visbook\\.com/"
+    ],
+    "website": "https://visbook.com"
+  },
   "Visa": {
     "cats": [
       41
@@ -1868,6 +2274,36 @@
     "saas": true,
     "website": "https://visely.io"
   },
+  "Visenze": {
+    "cats": [
+      6
+    ],
+    "description": "Visenze is an AI commerce platform specializing in search and discovery solutions to help businesses improve product visibility and customer engagement.",
+    "icon": "Visenze.svg",
+    "js": {
+      "ViSenzeAnalytics": "",
+      "visenzeLayer": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.visenze\\.com"
+    ],
+    "website": "https://www.visenze.com"
+  },
+  "VisiOpt": {
+    "cats": [
+      74
+    ],
+    "description": "Visiopt™ is a powerful yet easy to use AI-driven Optimization System that enables you to manufacture your perfect customer at scale like a well oiled machine.",
+    "icon": "visiopt.png",
+    "js": {
+      "visiopt_code": ""
+    },
+    "scriptSrc": [
+      "visiopt\\.com"
+    ],
+    "website": "https://visiopt.com"
+  },
   "Visible Privacy": {
     "cats": [
       67
@@ -1894,6 +2330,23 @@
     },
     "saas": true,
     "website": "https://visitor.chat"
+  },
+  "Visitor.js": {
+    "cats": [
+      76
+    ],
+    "description": "Visitor.js is a tool that personalizes website content to optimize user engagement and improve conversion rates.",
+    "icon": "Visitor.svg",
+    "pricing": [
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "www\\.visitorjs\\.com"
+    ],
+    "website": "https://www.visitorjs.com"
   },
   "VisitorVille": {
     "cats": [
@@ -2115,6 +2568,18 @@
     "saas": true,
     "website": "https://vivenu.com"
   },
+  "Vizium": {
+    "cats": [
+      90
+    ],
+    "description": "Vizium is a platform that aggregates and analyzes patient reviews to support healthcare quality assessment.",
+    "icon": "Vizium.svg",
+    "saas": true,
+    "scriptSrc": [
+      "portal\\.vizium\\.co"
+    ],
+    "website": "https://www.vizium.com/products/patient-surveying"
+  },
   "Vizury": {
     "cats": [
       32
@@ -2203,6 +2668,22 @@
     ],
     "website": "https://voiceintuitive.com/en/voice-intuitive-tm/"
   },
+  "Voizee": {
+    "cats": [
+      52
+    ],
+    "description": "Voizee is an AI-powered platform that enables businesses to manage automated and human-assisted text messaging and voice calling for customer communication and operational workflows.",
+    "icon": "Voizee.svg",
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "widget\\.voizee\\.com/"
+    ],
+    "website": "https://voizee.com"
+  },
   "Volley": {
     "cats": [
       5
@@ -2220,6 +2701,24 @@
       "widget\\.meetvolley\\.com/"
     ],
     "website": "https://meetvolley.com"
+  },
+  "Voltage": {
+    "cats": [
+      41
+    ],
+    "description": "Voltage is a payments platform that enables users to send bitcoin globally through a secure network.",
+    "icon": "Voltage.svg",
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "btcpay0\\.voltageapp\\.io"
+    ],
+    "website": "https://www.voltage.cloud"
   },
   "Voltn": {
     "cats": [
@@ -2397,6 +2896,23 @@
     "saas": true,
     "website": "https://www.vouched.id"
   },
+  "Voucherify": {
+    "cats": [
+      84
+    ],
+    "description": "Voucherify is an incentive optimization engine designed for high-frequency commerce.",
+    "icon": "Voucherify.svg",
+    "pricing": [
+      "mid",
+      "recurring",
+      "poa"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "\\.voucherify\\.io/"
+    ],
+    "website": "https://www.voucherify.io"
+  },
   "Vouchley": {
     "cats": [
       90
@@ -2443,6 +2959,21 @@
       "zingaya\\.com"
     ],
     "website": "https://voximplant.com/products/click-to-call"
+  },
+  "Vrio": {
+    "cats": [
+      6
+    ],
+    "description": "Vrio is a headless ecommerce platform offering API-driven and hosted solutions for building and managing online stores.",
+    "icon": "Vrio.svg",
+    "meta": {
+      "readme-subdomain": "^vrio-api$"
+    },
+    "saas": true,
+    "scripts": [
+      "\\.vrio\\.app"
+    ],
+    "website": "https://www.vrio.com"
   },
   "Vtiger": {
     "cats": [
@@ -2702,6 +3233,22 @@
     ],
     "website": "https://vyper.io"
   },
+  "Vyve+": {
+    "cats": [
+      32
+    ],
+    "description": "Vyve+ is an AI-powered platform that integrates marketing and sales automation tools into a single system.",
+    "icon": "Vyve.svg",
+    "pricing": [
+      "mid",
+      "recurring"
+    ],
+    "saas": true,
+    "scripts": [
+      "app\\.vyveplus\\.ai"
+    ],
+    "website": "https://vyveplus.ai"
+  },
   "v4Guard Checkpoint": {
     "cats": [
       16
@@ -2763,6 +3310,24 @@
     ],
     "saas": true,
     "website": "https://vchat.vn"
+  },
+  "vFairs": {
+    "cats": [
+      104
+    ],
+    "description": "vFairs is an event management platform for organizing customizable in-person and virtual events.",
+    "dom": [
+      "scripts[data-domain*='vfairscombined.com']"
+    ],
+    "icon": "vFairs.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "scripts": [
+      "vfairs\\.com"
+    ],
+    "website": "https://www.vfairs.com"
   },
   "vcita": {
     "cats": [

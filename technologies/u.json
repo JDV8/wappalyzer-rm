@@ -208,6 +208,40 @@
     ],
     "website": "https://designsystem.digital.gov"
   },
+  "UXSniff": {
+    "cats": [
+      10
+    ],
+    "description": "UXSniff is a UX analysis tool that automatically detects usability issues by analyzing user behavior, including layout shifts and rage clicks, to identify potential conversion problems early.",
+    "icon": "UXSniff.svg",
+    "js": {
+      "__UXS_BEACON_COOLDOWN_MS": "",
+      "__uxs_beaconInCooldown": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "api\\.uxsniff\\.com"
+    ],
+    "website": "https://uxsniff.com"
+  },
+  "Uber": {
+    "cats": [
+      19
+    ],
+    "description": "Uber domain verification, used by Uber for Business to prove ownership of a company domain.",
+    "dns": {
+      "TXT": [
+        "uber-domain-verification="
+      ]
+    },
+    "icon": "Uber.svg",
+    "saas": true,
+    "website": "https://www.uber.com"
+  },
   "Ubercart": {
     "cats": [
       6
@@ -532,6 +566,18 @@
     ],
     "website": "https://umijs.org"
   },
+  "Umni": {
+    "cats": [
+      52
+    ],
+    "description": "Umni is a platform that provides an AI chatbot designed to automate and improve customer service, sales interactions, and marketing processes.",
+    "icon": "Umni.svg",
+    "saas": true,
+    "scriptSrc": [
+      "widget\\.umni\\.bg"
+    ],
+    "website": "https://umni.bg"
+  },
   "Umso": {
     "cats": [
       51
@@ -571,6 +617,18 @@
     ],
     "saas": true,
     "website": "https://unas.hu"
+  },
+  "Unblu Virtual Agent": {
+    "cats": [
+      52
+    ],
+    "description": "Unblu Virtual Agent is a platform that provides customers with 24/7 access to intelligent, automated conversations designed to feel human.",
+    "icon": "Unblu.svg",
+    "saas": true,
+    "scripts": [
+      "\\.unblu\\.com/"
+    ],
+    "website": "https://www.unblu.com"
   },
   "Unbounce": {
     "cats": [
@@ -745,6 +803,23 @@
     "saas": true,
     "website": "https://unicornplatform.com"
   },
+  "Uniform Digital Experience": {
+    "cats": [
+      1
+    ],
+    "description": "Uniform Digital Experience is a digital experience platform (DXP) designed to manage, deliver, and optimize content and interactions across multiple digital channels.",
+    "icon": "UniformDigitalExperience.svg",
+    "js": {
+      "__UNIFORM_CONTEXTUAL_EDITING_CONTEXT__": "",
+      "__UNIFORM_DEVTOOLS_CONTEXT_INSTANCE__": "",
+      "isUniform": ""
+    },
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://www.uniform.dev"
+  },
   "Unilog": {
     "cats": [
       6
@@ -758,6 +833,21 @@
       "\\.unilogcorp\\.com/"
     ],
     "website": "https://unilogcorp.com"
+  },
+  "Unipag": {
+    "cats": [
+      32
+    ],
+    "description": "Unipag is a universal sales promotion platform designed to streamline and manage promotional campaigns across various channels.",
+    "icon": "Unipag.svg",
+    "js": {
+      "Unipag": ""
+    },
+    "saas": true,
+    "scriptSrc": [
+      "cdn\\.unipag\\.com"
+    ],
+    "website": "https://www.unipag.com"
   },
   "Unito Hub": {
     "cats": [
@@ -920,6 +1010,21 @@
     ],
     "website": "https://www.unstack.com"
   },
+  "Untree": {
+    "cats": [
+      51
+    ],
+    "description": "Untree is a provider of free Bootstrap templates for building responsive websites.",
+    "icon": "Untree.svg",
+    "meta": {
+      "author": "Untree\\.co"
+    },
+    "requires": [
+      "Bootstrap"
+    ],
+    "saas": true,
+    "website": "https://untree.co"
+  },
   "UpScale Systems": {
     "cats": [
       32
@@ -1009,6 +1114,21 @@
     "saas": true,
     "website": "https://www.upgates.com"
   },
+  "Uplifter": {
+    "cats": [
+      53
+    ],
+    "description": "Uplifter is a membership management software that organizes member data, tracks participation, processes payments, and supports communication within organizations.",
+    "icon": "Uplifter.svg",
+    "js": {
+      "UPLIFTER_STRTOTIME_SETTINGS": ""
+    },
+    "saas": true,
+    "scripts": [
+      "\\.uplifterinc\\.com"
+    ],
+    "website": "https://www.uplifterinc.com"
+  },
   "Uplisting": {
     "cats": [
       93
@@ -1044,6 +1164,29 @@
     ],
     "website": "https://uploadcare.com"
   },
+  "Uplynk": {
+    "cats": [
+      38
+    ],
+    "description": "Uplynk is a video streaming platform that provides tools for live and on-demand video delivery, including encoding, transcoding, and content management.",
+    "dom": [
+      "video[src*='.uplynk.com/'], img[data-thumbnailurl*='.uplynk.com/']"
+    ],
+    "headers": {
+      "content-security-policy": "\\.uplynk\\.com"
+    },
+    "icon": "Uplynk.svg",
+    "js": {
+      "UPLYNK": "",
+      "_uplynk_async_wget2_data": ""
+    },
+    "pricing": [
+      "payg",
+      "recurring",
+      "high"
+    ],
+    "website": "https://www.uplynk.com"
+  },
   "Upptime": {
     "cats": [
       13
@@ -1057,6 +1200,19 @@
     "icon": "Upptime.svg",
     "oss": true,
     "website": "https://upptime.js.org"
+  },
+  "Uppy": {
+    "cats": [
+      59
+    ],
+    "description": "Uppy is an open-source, modular JavaScript file uploader designed for integration and file management across web applications.",
+    "icon": "Uppy.svg",
+    "js": {
+      "Uppy.Audio": "",
+      "UppyUploader": ""
+    },
+    "oss": true,
+    "website": "https://uppy.io"
   },
   "Upravel": {
     "cats": [
@@ -1164,6 +1320,18 @@
       "app\\.upserve\\.com/"
     ],
     "website": "https://onlineordering.upserve.com"
+  },
+  "Upstack Data": {
+    "cats": [
+      32
+    ],
+    "description": "Upstack Data is a toolkit for data-driven marketing that includes multi-touch attribution, advanced C-API integration, and identity resolution capabilities.",
+    "icon": "UpstackData.svg",
+    "js": {
+      "_upstack": ""
+    },
+    "saas": true,
+    "website": "https://www.upstackdata.com"
   },
   "Upsy": {
     "cats": [
@@ -1279,6 +1447,21 @@
     "saas": true,
     "website": "https://upvoty.com"
   },
+  "Ureserv": {
+    "cats": [
+      93
+    ],
+    "description": "Ureserv is an online restaurant reservation and table management system that enables booking, availability tracking, and seating coordination for dining establishments.",
+    "dom": [
+      "iframe[src*='www.ureserv.com/']"
+    ],
+    "icon": "Ureserv.svg",
+    "pricing": [
+      "poa"
+    ],
+    "saas": true,
+    "website": "https://ureserv.com"
+  },
   "Urllo": {
     "cats": [
       64
@@ -1338,6 +1521,26 @@
     ],
     "saas": true,
     "website": "https://uscreen.tv/"
+  },
+  "Useberry": {
+    "cats": [
+      10
+    ],
+    "description": "Useberry is a platform that provides tools for conducting and analyzing user testing in a single integrated environment.",
+    "icon": "Useberry.svg",
+    "js": {
+      "useberryLive": ""
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "api\\.useberry\\.com"
+    ],
+    "website": "https://www.useberry.com"
   },
   "User Accessibility": {
     "cats": [
@@ -1549,6 +1752,26 @@
     "saas": true,
     "website": "https://www.userlane.com"
   },
+  "Userlink": {
+    "cats": [
+      52
+    ],
+    "description": "Userlink is a platform that integrates AI chatbots into webshops to improve customer experience and boost sales.",
+    "icon": "Userlink.svg",
+    "js": {
+      "setUserlinkChatVisible": "",
+      "userlinkIsInAvailableTimePeriod": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "scriptSrc": [
+      "files\\.userlink\\.ai"
+    ],
+    "website": "https://userlink.ai"
+  },
   "Userpilot": {
     "cats": [
       58,
@@ -1632,6 +1855,20 @@
       "static\\.usizy\\.es/"
     ],
     "website": "https://usizy.com"
+  },
+  "Utiq": {
+    "cats": [
+      36
+    ],
+    "description": "Utiq empowers brands and publishers to address audiences through Telco-powered first-party identifier.",
+    "icon": "Utiq.svg",
+    "js": {
+      "Utiq": ""
+    },
+    "scriptSrc": [
+      "/utiqloader\\.js"
+    ],
+    "website": "https://utiq.com/"
   },
   "Uvicorn": {
     "cats": [
@@ -1787,6 +2024,24 @@
       "fecdn\\.user1st\\.info/Loader/head"
     ],
     "website": "https://www.user1st.com/uremediate/"
+  },
+  "uSocial": {
+    "cats": [
+      5
+    ],
+    "description": "uSocial is a tool that generates customizable Share and Like buttons for websites, enabling quick integration of social interaction features.",
+    "icon": "uSocial.svg",
+    "js": {
+      "uSocial.init": "",
+      "uSocialLogin": "",
+      "uSocialShare": ""
+    },
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://usocial.pro"
   },
   "uhChat": {
     "cats": [
