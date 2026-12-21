@@ -580,6 +580,18 @@
     ],
     "website": "https://www.stnvideo.com"
   },
+  "STTC by Sanitize": {
+    "cats": [
+      57
+    ],
+    "description": "STTC is an HTML-first, Bun-native static site renderer with components, images, SEO and discovery output built in.",
+    "icon": "STTC.svg",
+    "meta": {
+      "generator": "^STTC$"
+    },
+    "oss": true,
+    "website": "https://github.com/asgerkrause/sttc"
+  },
   "STUDIO": {
     "cats": [
       51
@@ -4246,6 +4258,18 @@
     ],
     "saas": true,
     "website": "https://web.sharing.tw"
+  },
+  "Sharkey": {
+    "cats": [
+      2
+    ],
+    "description": "Sharkey is a free, open-source decentralised microblogging server, a fork of Misskey, that federates over ActivityPub.",
+    "dom": [
+      "link[href*='/static-assets/fonts/sharkey-icons/']"
+    ],
+    "icon": "Sharkey.png",
+    "oss": true,
+    "website": "https://joinsharkey.org"
   },
   "SharpSpring": {
     "cats": [
@@ -10179,6 +10203,39 @@
     ],
     "saas": true,
     "website": "https://www.solvemate.com"
+  },
+  "Solvexo": {
+    "cats": [
+      6
+    ],
+    "description": "Solvexo is an all-in-one commerce platform for online stores, point of sale, digital products and services.",
+    "headers": {
+      "x-solvexo-platform": "",
+      "x-solvexo-store": "",
+      "x-powered-by": "^Solvexo$"
+    },
+    "meta": {
+      "generator": "^Solvexo$",
+      "solvexo-shop-id": ""
+    },
+    "js": {
+      "Solvexo": "",
+      "Solvexo.platform": "^Solvexo$",
+      "Solvexo.shop": ""
+    },
+    "scriptSrc": [
+      "/_solvexo/storefront\\.js"
+    ],
+    "url": [
+      "^https?://[^/]+\\.solvexo\\.store(?:/|$)"
+    ],
+    "saas": true,
+    "pricing": [
+      "low",
+      "recurring"
+    ],
+    "website": "https://www.solvexo.store",
+    "icon": "Solvexo.png"
   },
   "Solvvy": {
     "cats": [
