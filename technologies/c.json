@@ -7075,6 +7075,26 @@
     "saas": true,
     "website": "https://commercehq.com"
   },
+  "CommerceOS": {
+    "cats": [
+      1,
+      6
+    ],
+    "description": "CommerceOS is a platform for building and running online stores and business websites, with themes, bookings and payments.",
+    "headers": {
+      "x-cos-render": "",
+      "x-cos-theme": ""
+    },
+    "meta": {
+      "generator": "^CommerceOS$"
+    },
+    "scriptSrc": [
+      "/_cos/rt/platform\\.[0-9a-f]+\\.js"
+    ],
+    "saas": true,
+    "website": "https://www.trycommerceos.com",
+    "icon": "CommerceOS.svg"
+  },
   "Commercelayer": {
     "cats": [
       6

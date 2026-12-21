@@ -4835,6 +4835,23 @@
     ],
     "website": "https://www.workday.com"
   },
+  "Workfile": {
+    "cats": [
+      51
+    ],
+    "description": "Workfile is a website builder that makes and hosts sites for small businesses from a conversation with AI.",
+    "icon": "Workfile.svg",
+    "meta": {
+      "generator": "^Workfile$"
+    },
+    "pricing": [
+      "freemium",
+      "low",
+      "recurring"
+    ],
+    "saas": true,
+    "website": "https://workfile.io"
+  },
   "Workplace by Meta": {
     "cats": [
       19
@@ -4993,6 +5010,21 @@
     "icon": "Wrike.png",
     "saas": true,
     "website": "https://www.wrike.com"
+  },
+  "WriteFreely": {
+    "cats": [
+      11
+    ],
+    "description": "WriteFreely is a free, open-source, minimalist blogging platform that federates over ActivityPub.",
+    "dom": [
+      "a[href='https://writefreely.org']"
+    ],
+    "icon": "WriteFreely.png",
+    "meta": {
+      "generator": "^WriteFreely$"
+    },
+    "oss": true,
+    "website": "https://writefreely.org"
   },
   "Wt": {
     "cats": [
